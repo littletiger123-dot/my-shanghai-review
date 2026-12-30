@@ -1,0 +1,1782 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f8f7f4">
+<title>胖虎の旅行札记 · 上海，侬好</title>
+<meta name="description" content="2026.12.25 — 12.27，上海，三天，从侬好到再会。">
+<meta property="og:title" content="胖虎の旅行札记 · 上海，侬好">
+<meta property="og:description" content="2026.12.25 — 12.27，上海，三天，从侬好到再会。">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="900">
+<meta property="og:site_name" content="胖虎の旅行札记">
+<meta property="og:type" content="article">
+<meta property="og:url" content="https://littletiger123-dot.github.io/my-shanghai-review/">
+<meta property="og:image" content="https://littletiger123-dot.github.io/my-shanghai-review/cover.jpg">
+<style>
+  :root{
+    --paper:#f8f7f4;
+    --ink:#191c20;
+    --ink-72:rgba(25,28,32,.74);
+    --ink-52:rgba(25,28,32,.52);
+    --ink-32:rgba(25,28,32,.32);
+    --line:rgba(25,28,32,.13);
+    --sun:#c29459;
+    --sky:#8fa9bb;
+    --serif:"Didot","Bodoni 72","Times New Roman","Songti SC",serif;
+    --serif-cn:"Songti SC","Noto Serif CJK SC","Source Han Serif SC","STSong","SimSun",serif;
+    --sans:"PingFang SC","Hiragino Sans GB","Noto Sans CJK SC","Helvetica Neue",sans-serif;
+    --mono:"SF Mono","JetBrains Mono","Menlo",monospace;
+    --ease:cubic-bezier(.16,1,.3,1);
+    --g:26px;--gy:clamp(44px,7vh,78px);
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.75;
+    overflow-x:hidden;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  ::selection{background:var(--ink);color:var(--paper)}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+  .wrap{max-width:1280px;margin:0 auto;padding:0 48px}
+  .micro{font-family:var(--mono);font-size:9.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--ink-32)}
+
+  .prog{position:fixed;top:0;left:0;right:0;height:1px;z-index:95}
+  .prog i{display:block;height:100%;width:0;background:var(--ink);opacity:.5}
+
+  /* 导航：标记 + 当前段落，不排标签 */
+  .nav{position:fixed;top:0;left:0;right:0;z-index:90;display:flex;align-items:center;gap:20px;
+    padding:22px 48px;transition:.5s var(--ease)}
+  .nav.on{background:rgba(248,247,244,.84);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);
+    box-shadow:0 1px 0 var(--line);padding:15px 48px}
+  .nav .mark{font-size:12px;letter-spacing:.16em;font-weight:700;color:var(--ink);text-decoration:none}
+  .nav .mark span{opacity:.32;margin:0 7px}
+  .navcur{margin-left:auto;font-family:var(--mono);font-size:9px;letter-spacing:.24em;
+    color:var(--ink-32);opacity:0;transform:translateY(-4px);transition:.5s var(--ease)}
+  .nav.on .navcur{opacity:1;transform:none}
+
+  /* 首屏 */
+  .hero{position:relative;min-height:82svh;display:flex;flex-direction:column;justify-content:flex-end;
+    padding:96px 0 26px;overflow:hidden;background:var(--paper)}
+  .hero .sky{position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(180deg,#d5e0e5 0%,#e6eceb 22%,#f1f1ec 48%,#faf8f4 76%,var(--paper) 100%)}
+  /* 冬日斜照：一束有边界的阳光，从右上进来，往下走淡掉；左上留一点冷影 */
+  .hero .shade{position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(200deg,rgba(96,122,140,.22) 0%,rgba(96,122,140,.09) 38%,rgba(96,122,140,0) 66%),
+      linear-gradient(20deg,rgba(255,246,230,.35) 0%,rgba(255,246,230,0) 26%)}
+  .hero .light{position:absolute;top:-34%;right:-6%;width:30%;height:190%;pointer-events:none;
+    transform:rotate(13deg);
+    background:linear-gradient(90deg,rgba(255,253,246,0) 30%,rgba(255,254,250,.97) 36%,
+      rgba(255,249,235,1) 52%,rgba(255,254,250,.9) 70%,rgba(255,253,246,0) 78%);
+    -webkit-mask-image:linear-gradient(to bottom,#000 8%,rgba(0,0,0,.62) 54%,rgba(0,0,0,0) 94%);
+    mask-image:linear-gradient(to bottom,#000 8%,rgba(0,0,0,.62) 54%,rgba(0,0,0,0) 94%);
+    filter:blur(4px)}
+  .hero .light.b{top:-44%;right:2%;width:15%;height:200%;opacity:.62;
+    background:linear-gradient(90deg,rgba(255,255,250,0) 30%,rgba(255,255,250,.9) 50%,rgba(255,255,250,0) 70%)}
+  .hero .light::after{content:"";position:absolute;inset:0;mix-blend-mode:screen;
+    background:radial-gradient(60% 34% at 88% 4%,rgba(255,246,228,.5) 0%,rgba(255,246,228,0) 70%)}
+  .hero .grain{position:absolute;inset:0;pointer-events:none;opacity:.5;mix-blend-mode:multiply;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.88' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='saturate' values='0'/%3E%3C/filter%3E%3Crect width='150' height='150' filter='url(%23n)' opacity='.045'/%3E%3C/svg%3E")}
+  .marks{position:absolute;inset:30px;pointer-events:none;z-index:4}
+  .marks i{position:absolute;width:20px;height:20px;border:0 solid rgba(25,28,32,.2)}
+  .marks i:nth-child(1){top:0;left:0;border-top-width:1px;border-left-width:1px}
+  .marks i:nth-child(2){top:0;right:0;border-top-width:1px;border-right-width:1px}
+  .marks i:nth-child(3){bottom:0;left:0;border-bottom-width:1px;border-left-width:1px}
+  .marks i:nth-child(4){bottom:0;right:0;border-bottom-width:1px;border-right-width:1px}
+  .hero .coords{position:absolute;right:52px;top:96px;z-index:4;writing-mode:vertical-rl;
+    font-family:var(--mono);font-size:9px;letter-spacing:.3em;color:var(--ink-32)}
+  .hero .wrap{position:relative;z-index:3;width:100%}
+  .hero .hair{width:44px;height:1px;background:var(--sun);opacity:.9;margin-bottom:22px}
+  .hero .meta{display:flex;gap:24px;flex-wrap:wrap;font-family:var(--mono);font-size:9px;
+    letter-spacing:.26em;color:var(--ink-32);text-transform:uppercase;margin-bottom:clamp(30px,6vh,62px)}
+  .hero h1{font-family:var(--serif-cn);font-weight:400;line-height:1.06;letter-spacing:.02em;
+    white-space:nowrap;color:var(--ink)}
+  .hero .kick{display:block;font-size:11.5px;font-weight:400;letter-spacing:.34em;color:var(--ink-52);
+    margin-bottom:22px;font-family:var(--sans)}
+  .hero .l1{display:block;font-size:clamp(50px,9vw,124px);font-weight:400;letter-spacing:.02em;
+    text-indent:-.02em}
+
+  /* 日期刻度轴 */
+  .tl{position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));
+    margin:14px 0 0;border-top:1px solid var(--line)}
+  .hero-foot{margin-top:auto;padding-top:clamp(44px,11vh,140px)}
+  .tl::after{content:"";position:absolute;right:0;top:-1px;width:1px;height:8px;background:var(--ink-32)}
+  .tl a{position:relative;display:block;min-width:0;padding:13px 8px 0 0;text-decoration:none;color:inherit}
+  .tl a i{position:absolute;left:0;top:-1px;width:1px;height:8px;background:var(--ink-32);transition:.45s var(--ease)}
+  .tl a b{display:block;font-family:var(--mono);font-size:11px;font-weight:500;letter-spacing:.16em;
+    color:var(--ink-52);transition:.4s}
+  .tl a span{display:block;margin-top:4px;font-size:11px;letter-spacing:.1em;color:var(--ink-32);transition:.4s}
+  .tl a:hover i{height:18px;background:var(--ink)}
+  .tl a:hover b,.tl a:hover span{color:var(--ink)}
+  .tl a.act i{height:24px;background:var(--sun)}
+  .tl a.act b{color:var(--ink)}
+
+  section{position:relative;overflow:hidden}
+  .day{padding:clamp(80px,10vh,124px) 0 34px;position:relative}
+  .day::before{content:"";position:absolute;inset:0 0 auto 0;height:520px;pointer-events:none;
+    background:linear-gradient(180deg,var(--wash,rgba(214,164,110,.10)),transparent);
+    -webkit-mask-image:linear-gradient(180deg,transparent,#000 16%,#000 62%,transparent);
+    mask-image:linear-gradient(180deg,transparent,#000 16%,#000 62%,transparent)}
+  .day>.wrap{position:relative;z-index:2}
+
+  .dh{display:grid;grid-template-columns:auto 1fr;column-gap:24px;align-items:baseline;margin-bottom:30px}
+  .dh .date{font-family:var(--serif);font-size:clamp(30px,4.6vw,62px);font-weight:400;font-style:italic;
+    line-height:.9;letter-spacing:-.01em}
+  .dh .rail{display:flex;align-items:center;gap:16px;padding-bottom:9px}
+  .dh .rail i{flex:1;height:1px;background:var(--line)}
+  .dh .rail span{font-family:var(--mono);font-size:9px;letter-spacing:.3em;color:var(--a1,var(--sun));
+    white-space:nowrap}
+  .dh .route{grid-column:2;margin-top:14px;font-size:13px;line-height:1.95;letter-spacing:.03em;
+    color:var(--ink-52);max-width:44em;white-space:nowrap}
+  .split{display:grid;grid-template-columns:minmax(0,560px) 1fr;gap:clamp(24px,5vw,72px);align-items:end}
+  .split-note{padding-bottom:34px}
+
+  .band-art{position:relative;z-index:2;height:112px;margin:6px 0 54px;color:var(--ink);opacity:.36}
+  .band-art svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1;
+    vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+
+  figure{margin:0}
+  .box{position:relative;overflow:hidden;background:transparent;cursor:zoom-in}
+  .box img{width:100%;height:100%;object-fit:cover;opacity:0;clip-path:inset(0 0 18% 0);
+    transition:opacity .85s ease,clip-path 1.15s var(--ease),transform 1.5s var(--ease)}
+  .box img.loaded{opacity:1;clip-path:inset(0)}
+  .box:hover img{transform:scale(1.012)}
+  .p34 .box{aspect-ratio:3/4}
+  .p43 .box{aspect-ratio:4/3}
+  .p11 .box{aspect-ratio:1/1}
+  .p45 .box{aspect-ratio:4/5}
+
+  .cap{display:flex;align-items:baseline;gap:8px;margin-top:10px;
+    font-family:var(--sans);font-size:11px;letter-spacing:.03em;color:var(--ink-52)}
+  .cap i{font-style:normal;font-family:var(--mono);font-size:9px;letter-spacing:.14em;
+    color:var(--ink-32);transition:.3s}
+  .box:hover+.cap i{color:var(--sun)}
+
+  .row{display:grid;gap:var(--g);margin-bottom:78px}
+  .r2{grid-template-columns:1fr 1fr}
+  .r3{grid-template-columns:repeat(3,1fr)}
+  .r4{grid-template-columns:repeat(4,1fr)}
+  .stack{display:grid;gap:var(--g);align-content:start}
+  .mid{margin-left:auto;margin-right:auto}
+
+  /* 纯文字图：整列完整陈列 */
+  .doc{margin:0 0 92px;max-width:640px}
+  .doc.alt{margin-left:auto;max-width:470px}
+  .doc.wide{max-width:700px}
+  .doc.narrow{max-width:min(470px,100%)}
+  .dlabel{display:flex;align-items:center;gap:12px;margin-bottom:14px;
+    font-family:var(--mono);font-size:9px;letter-spacing:.26em;color:var(--ink-32)}
+  .dlabel::after{content:"";flex:1;height:1px;background:var(--line)}
+  .doc .box{aspect-ratio:auto;background:#fff;box-shadow:0 20px 46px -34px rgba(25,28,32,.46)}
+  .doc .box img{height:auto;object-fit:contain;clip-path:none;opacity:0}
+  .doc .box img.loaded{opacity:1}
+  .doc .box:hover img{transform:none}
+
+  .trip{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-bottom:24px}
+  .trip figcaption{margin-top:9px}
+
+  .vlabel{writing-mode:vertical-rl;font-family:var(--mono);font-size:9px;letter-spacing:.32em;
+    line-height:2.4;color:var(--ink-32)}
+
+  .endnote{display:flex;gap:18px;align-items:flex-start;margin:0 0 68px}
+  .endnote i{width:1px;height:48px;background:var(--a1,var(--sun));opacity:.85;flex:none}
+  .endnote p{font-size:clamp(17px,1.9vw,21px);line-height:1.9;letter-spacing:.05em;color:var(--ink-72)}
+
+  /* 夜 */
+  .night{background:#0e1014;color:#f2eee6;padding:clamp(76px,9vh,112px) 0 74px;--a1:#d98aa3}
+  .night::before{content:"";position:absolute;inset:0;pointer-events:none;
+    background:
+      radial-gradient(44% 30% at 10% 2%,rgba(217,138,163,.18),transparent 72%),
+      radial-gradient(46% 34% at 90% 58%,rgba(139,116,216,.14),transparent 74%)}
+  .night>.wrap{position:relative;z-index:2}
+  .night .date{font-family:var(--sans);font-weight:900;font-size:clamp(30px,5.6vw,74px);
+    letter-spacing:.04em;line-height:1.15}
+  .night .rail i{background:rgba(242,238,230,.18)}
+  .night .rail span{color:#d98aa3}
+  .night .route{color:rgba(242,238,230,.58)}
+  .night .cap{color:rgba(242,238,230,.62)}
+  .night .cap i{color:rgba(242,238,230,.32)}
+  .night .box{background:#080a0d}
+  .night .dlabel{color:rgba(242,238,230,.32)}
+  .night .dlabel::after{background:rgba(242,238,230,.14)}
+  .night .doc .box{box-shadow:0 26px 60px -36px #000}
+  .night .box:hover+.cap i{color:#d98aa3}
+
+  /* 收尾 */
+  .outro{padding:clamp(14px,2.2vh,28px) 0 34px;text-align:center;position:relative;overflow:hidden}
+  .outro .band{height:132px;margin:0 0 10px;color:var(--ink);opacity:.46}
+  .outro .band svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1;
+    vector-effect:non-scaling-stroke;stroke-linecap:round}
+  .outro p{font-family:var(--serif-cn);font-weight:400;font-size:clamp(20px,2.4vw,30px);line-height:2.05;letter-spacing:.09em;color:var(--ink-72)}
+  .outro .sig{margin-top:15px;font-family:var(--mono);font-size:9px;letter-spacing:.34em;color:var(--ink-32)}
+  footer{border-top:1px solid var(--line);display:flex;justify-content:space-between;
+    gap:18px;flex-wrap:wrap;font-family:var(--mono);font-size:9.5px;letter-spacing:.18em;color:var(--ink-32)}
+  /* .wrap 的 padding 会盖住 footer 的简写，这里单独给上下留白（桌面 84px 呼吸位） */
+  footer.wrap{padding-top:20px;padding-bottom:84px}
+
+  .lb{position:fixed;inset:0;z-index:120;display:none;background:rgba(10,12,15,.96);
+    backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);color:#f2eee6}
+  .lb.on{display:flex;align-items:center;justify-content:center}
+  .lb figure{max-width:min(94vw,1200px);max-height:92vh;display:flex;flex-direction:column;
+    align-items:center;gap:14px}
+  .lb img{max-width:100%;max-height:80vh;width:auto;height:auto;object-fit:contain;
+    box-shadow:0 40px 90px -50px #000}
+  .lb figcaption{font-family:var(--mono);font-size:9.5px;letter-spacing:.2em;
+    color:rgba(242,238,230,.55);min-height:1em}
+  .lb button{position:absolute;background:none;border:1px solid rgba(242,238,230,.24);color:#f2eee6;
+    cursor:pointer;font-family:var(--mono);font-size:10px;transition:.3s var(--ease)}
+  .lb .x{top:26px;right:26px;width:42px;height:42px;font-size:13px}
+  .lb .pv,.lb .nx{top:50%;transform:translateY(-50%);width:44px;height:44px;font-size:15px}
+  .lb .pv{left:22px}.lb .nx{right:22px}
+  .lb button:hover{background:rgba(242,238,230,.14);border-color:#f2eee6}
+  .lb .count{position:absolute;left:0;right:0;bottom:22px;text-align:center;font-family:var(--mono);
+    font-size:9px;letter-spacing:.28em;color:rgba(242,238,230,.38)}
+
+  .top{position:fixed;right:26px;bottom:96px;z-index:88;width:42px;height:42px;border:1px solid var(--line);
+    background:rgba(248,247,244,.9);backdrop-filter:blur(10px);font-family:var(--mono);font-size:12px;
+    color:var(--ink-52);cursor:pointer;opacity:0;pointer-events:none;transform:translateY(8px);
+    transition:.45s var(--ease)}
+  .top.on{opacity:1;pointer-events:auto;transform:none}
+  .top:hover{color:var(--ink);border-color:var(--ink-52)}
+
+  /* 开屏：一截胶卷，随时光拉过去 */
+  .reel{position:fixed;inset:0;z-index:210;background:#0b0d10;overflow:hidden;
+    display:flex;align-items:center;justify-content:center;
+    transition:transform .82s cubic-bezier(.4,0,.2,1),opacity .7s ease-out;
+    will-change:transform;backface-visibility:hidden;contain:layout paint}
+  .reel.out{transform:translateY(-101%)}
+  .reel .strip{position:relative;background:#1c1f23;padding:24px 0;
+    box-shadow:0 40px 120px -50px #000}
+  .reel .strip::before,.reel .strip::after{content:"";position:absolute;left:0;right:0;height:7px;
+    background-image:repeating-linear-gradient(90deg,rgba(255,255,255,.2) 0 9px,transparent 9px 27px)}
+  .reel .strip::before{top:9px}
+  .reel .strip::after{bottom:9px}
+  .reel .frames{display:flex;gap:5px;height:clamp(150px,23vh,260px);padding:0 16px;width:max-content;
+    animation:roll 30s linear infinite;will-change:transform;
+    transform:translate3d(0,0,0);backface-visibility:hidden}
+  .reel .frames figure{height:100%;flex:none}
+  .reel .frames img{height:100%;width:auto;object-fit:cover;display:block}
+  @keyframes roll{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .reel .rcap{position:absolute;left:50%;bottom:-44px;transform:translateX(-50%);white-space:nowrap;
+    font-family:var(--mono);font-size:8.5px;letter-spacing:.42em;color:rgba(242,238,230,.4)}
+  .reel .skip{position:absolute;top:24px;right:30px;background:none;border:0;cursor:pointer;
+    font-family:var(--mono);font-size:9px;letter-spacing:.24em;color:rgba(242,238,230,.45)}
+  .reel .skip:hover{color:#f2eee6}
+
+  /* ===== 第 13 轮 ===== */
+  /* 圆框互动：一大一小、交错重叠 */
+  .discrow{gap:0;justify-content:center;align-items:center;width:max-content;
+    max-width:100%;margin:0 auto var(--gy)}
+  .discrow figure{position:relative;margin:0}
+  .discrow figure:nth-child(1) .disc{width:clamp(246px,33vw,392px)}
+  .discrow figure:nth-child(2){margin-left:clamp(-92px,-6.2vw,-48px)}
+  .discrow figure:nth-child(2) .disc{width:clamp(206px,27vw,318px);
+    margin-top:clamp(52px,9.5vw,128px)}
+  .discrow figure:nth-child(2) .disc::after{content:"";position:absolute;inset:-9px;
+    border:1px solid rgba(25,28,32,.12);border-radius:50%;pointer-events:none}
+  .discrow figure:nth-child(2) .cap{margin-top:14px;padding-left:clamp(56px,7vw,104px)}
+
+  /* 标题压图：带底色的文本框 */
+  /* 两图并排：等高、同一行 */
+  .duo{display:grid;grid-template-columns:1fr 1fr;gap:clamp(12px,2.4vw,34px);
+    align-items:start;margin:0 0 var(--gy)}
+  .duo figure{margin:0;min-width:0}
+  .duo .box{aspect-ratio:auto;background:transparent;
+    box-shadow:0 26px 50px -34px rgba(25,28,32,.46)}
+  .duo .box img{height:auto;width:100%;object-fit:contain;clip-path:none}
+  .duo .box:hover img{transform:none}
+  .duo .cap{margin-top:10px}
+  .duo.frame .box{background:#fff;padding:clamp(7px,.9vw,13px);
+    box-shadow:0 26px 52px -34px rgba(25,28,32,.5),0 0 0 1px rgba(25,28,32,.05)}
+  .duo.sink figure:nth-child(2){margin-top:clamp(14px,3vw,44px)}
+
+  /* 门窗贴：圆形裁切 + 卡通描边与星角 */
+  .poprow{display:flex;justify-content:center;align-items:flex-start;flex-wrap:nowrap;
+    gap:clamp(12px,2.6vw,38px)}
+  .poprow figure{position:relative;margin:0;flex:0 1 auto;min-width:0}
+  .poprow .pop{width:clamp(148px,31vw,392px);max-width:100%;aspect-ratio:1;border-radius:50%;
+    overflow:hidden;background:#f2f0e9;cursor:zoom-in;
+    box-shadow:0 30px 56px -36px rgba(25,28,32,.55)}
+  .poprow .pop img{width:100%;height:100%;object-fit:cover;object-position:50% 44%}
+  .poprow .pop:hover img{transform:none}
+  .poprow .pop::after{content:"";position:absolute;inset:0;border-radius:50%;pointer-events:none;
+    box-shadow:inset 0 0 0 6px #fff,inset 0 0 0 6.5px rgba(25,28,32,.22)}
+  .poprow figure::after{content:"";position:absolute;width:clamp(10px,1.15vw,15px);aspect-ratio:1;
+    background:var(--sun);opacity:.9;
+    clip-path:polygon(50% 0,59% 41%,100% 50%,59% 59%,50% 100%,41% 59%,0 50%,41% 41%)}
+  .poprow figure:nth-child(1)::after{left:3%;top:-12px}
+  .poprow figure:nth-child(2)::after{right:1%;bottom:-8px}
+
+  /* 金句式图注 */
+  /* 窗贴：圆角贴纸（整幅不裁切、人物完整）＋卡通星角 */
+  .duo.star figure{position:relative}
+  .duo.star figure .box{position:relative;border-radius:clamp(16px,2.2vw,26px);overflow:hidden;
+    background:#efece4;box-shadow:0 12px 30px -22px rgba(25,28,32,.5)}
+  .duo.star figure .box::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+    box-shadow:inset 0 0 0 6px #fff,inset 0 0 0 6.5px rgba(25,28,32,.22)}
+  .duo.star figure .box img{height:auto;width:100%;object-fit:contain}
+  .duo.star figure::after{content:"";position:absolute;width:clamp(10px,1.1vw,15px);aspect-ratio:1;
+    background:var(--sun);opacity:.9;
+    clip-path:polygon(50% 0,59% 41%,100% 50%,59% 59%,50% 100%,41% 59%,0 50%,41% 41%)}
+  .duo.star figure:nth-child(1)::after{left:-6px;top:-14px}
+  .duo.star figure:nth-child(2)::after{right:-4px;bottom:-10px}
+
+  /* 从餐桌走向跑道的过渡线条 */
+  .runline{width:min(680px,88%);margin:calc(var(--gy) * -.25) auto calc(var(--gy) * .82);
+    height:clamp(56px,6.4vw,88px);color:var(--a1,var(--sun));opacity:.62}
+  .runline svg{display:block;width:100%;height:100%}
+
+  /* 从餐桌走向跑道：三个跑者＋流动速度线 */
+  .runband{width:min(660px,90%);margin:calc(var(--gy) * .1) auto calc(var(--gy) * .62);
+    height:clamp(76px,8.2vw,110px);color:var(--a1,var(--sun));opacity:.76}
+  .runband svg{display:block;width:100%;height:100%}
+  .runband .spd{stroke-dasharray:9 13;animation:runspd 2.4s linear infinite}
+  @keyframes runspd{to{stroke-dashoffset:-44}}
+  .runband .runners g{animation:runbob 1.6s ease-in-out infinite}
+  .runband .runners g:nth-child(1){--tx:168px;--ty:72px}
+  .runband .runners g:nth-child(2){--tx:372px;--ty:72px;animation-delay:.22s}
+  .runband .runners g:nth-child(3){--tx:576px;--ty:72px;animation-delay:.44s}
+  @keyframes runbob{
+    0%,100%{transform:translate(var(--tx),var(--ty))}
+    50%{transform:translate(var(--tx),calc(var(--ty) - 4px))}
+  }
+  @media (prefers-reduced-motion:reduce){
+    .runband .spd,.runband .runners g{animation:none}
+    .runband .runners g:nth-child(1){transform:translate(168px,72px)}
+    .runband .runners g:nth-child(2){transform:translate(372px,72px)}
+    .runband .runners g:nth-child(3){transform:translate(576px,72px)}
+  }
+
+  .qcap{margin-top:clamp(14px,2vw,22px);text-align:center;font-family:var(--serif-cn);
+    font-weight:400;font-size:clamp(17px,1.95vw,25px);letter-spacing:.1em;line-height:1.6;
+    color:var(--a1)}
+
+  .platecase{position:relative;margin:0 0 var(--gy);width:min(1080px,94%);margin-left:auto;margin-right:auto}
+  .platecase .box{aspect-ratio:auto}
+  .platecase .plate{position:absolute;left:clamp(16px,2.6vw,44px);bottom:auto;top:clamp(16px,2.8vw,46px);
+    max-width:min(44%,420px);padding:clamp(9px,1.2vw,15px) clamp(12px,1.7vw,20px);
+    background:rgba(248,247,244,.93);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);
+    box-shadow:0 26px 60px -34px rgba(0,0,0,.55)}
+  .platecase .tt{font-family:var(--serif-cn);font-weight:400;
+    font-size:clamp(13.5px,1.3vw,18px);line-height:1.55;letter-spacing:.02em;margin:0}
+  .platecase .ts{margin-top:6px;font-family:var(--mono);font-size:8.5px;
+    letter-spacing:.18em;color:var(--ink-52)}
+
+  /* 备注式单张：细线 + 小尺寸，靠右 */
+  .note{display:grid;grid-template-columns:1px minmax(0,1fr);gap:clamp(16px,2.8vw,34px);
+    width:min(720px,80%);margin:0 auto var(--gy);align-items:start}
+  .note .vr{width:1px;align-self:stretch;background:var(--ink);opacity:.16}
+  .note .cap{margin-top:12px}
+  .notebox{position:relative}
+  /* 展签气泡贴在画作右下空白处 */
+  .tagcut{position:absolute;right:13.5%;bottom:17%;width:min(36%,315px);margin:0;
+    border-radius:3px;box-shadow:0 12px 28px -16px rgba(0,0,0,.5),0 0 0 1px rgba(25,28,32,.14)}
+  .tagcut .box{border-radius:inherit;overflow:hidden}
+  .tagcut .box img{height:auto;width:100%;object-fit:contain}
+  /* 收尾：合德路 552 的红蝴蝶结 */
+  .bowend{width:min(940px,96%);margin:0 auto;border-radius:2px;
+    box-shadow:0 26px 54px -44px rgba(0,0,0,.45)}
+  .bowend .box{border-radius:inherit}
+  .bowend .box img{height:auto;width:100%;object-fit:contain}
+
+  /* 看展部分的分组：一张大、两张小的秩序感 */
+  .gal{display:grid;gap:clamp(10px,1.6vw,18px);margin:0 0 var(--gy)}
+  .gal.a{grid-template-columns:1fr 1fr}
+  .gal.b{grid-template-columns:0.62fr 1fr 0.62fr;align-items:end}
+  .gal .box{aspect-ratio:auto}
+  .gal .cap{margin-top:9px}
+
+  /* 咖啡一段的图形氛围 */
+  .cbrew{position:relative;display:flex;align-items:flex-end;justify-content:space-between;
+    gap:clamp(12px,2vw,32px);margin:0 0 clamp(24px,3.2vw,42px);
+    padding-bottom:11px;border-bottom:1px solid rgba(25,28,32,.11)}
+  .cbrew .cup{flex:0 0 auto;width:clamp(62px,6.4vw,102px);height:clamp(62px,6.4vw,102px)}
+  .cbrew .cup svg{width:100%;height:100%;overflow:visible}
+  .cbrew .beans{flex:1;display:flex;align-items:flex-end;justify-content:space-around;
+    padding:0 clamp(6px,1.6vw,26px)}
+  .cbrew .bean{display:block;width:clamp(18px,1.9vw,27px);height:auto;
+    transform:translateY(clamp(-9px,-.9vw,-4px))}
+  .cbrew .bean:nth-child(even){transform:translateY(clamp(2px,.5vw,7px))}
+  .cbrew .bean ellipse{fill:rgba(112,76,52,.33)}
+  .cbrew .bean path{stroke:rgba(112,76,52,.55);stroke-width:1.4;fill:none;stroke-linecap:round}
+  .cbrew .st{fill:none;stroke:rgba(75,127,153,.6);stroke-width:2.4;stroke-linecap:round;
+    opacity:.78;animation:rise 5.6s ease-in-out infinite}
+  .cbrew .st.d2{animation-delay:.9s}
+  .cbrew .st.d3{animation-delay:1.8s}
+  @keyframes rise{0%{opacity:.22;transform:translateY(3px)}
+    45%{opacity:.92}75%{opacity:.45;transform:translateY(-7px)}
+    100%{opacity:.22;transform:translateY(3px)}}
+
+  /* 进入演唱会前的光带过渡 */
+  .livegap{position:relative;height:clamp(150px,21vh,236px);margin:clamp(28px,4.6vh,56px) 0 -34px;
+    width:100vw;margin-left:calc(50% - 50vw);overflow:hidden;
+    background:linear-gradient(180deg,var(--paper) 0%,#f1eade 24%,#dcbe9c 42%,
+      #a87a70 56%,#5b4551 72%,#261f27 87%,#0e1014 100%)}
+  .livegap svg{position:absolute;inset:0;width:100%;height:100%}
+  .livegap .bm{transform-origin:50% 100%;animation:sweep 7s ease-in-out infinite alternate}
+  .livegap .bm:nth-child(2){animation-delay:1.1s}
+  .livegap .bm:nth-child(3){animation-delay:2.2s}
+  .livegap .bm:nth-child(4){animation-delay:3.3s}
+  @keyframes sweep{from{opacity:.16;transform:rotate(-3deg) scaleY(1)}
+    to{opacity:.42;transform:rotate(3deg) scaleY(1.06)}}
+
+  /* 开幕页的圣诞树 */
+  .reel .rtree{position:absolute;left:50%;transform:translateX(-50%);
+    top:calc(100% + clamp(46px,7.2vh,74px));z-index:3;width:clamp(92px,9.4vw,132px)}
+  .reel .rtree svg{width:100%;height:auto;overflow:visible}
+  .reel .rtree .ribbon{stroke:#f6f3ec;stroke-width:2.4;fill:none;stroke-linecap:round;
+    filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))}
+  .reel .rtree .ribbonk{fill:#f6f3ec;filter:drop-shadow(0 1px 2px rgba(0,0,0,.45))}
+  .reel .rtree .bow{fill:#f6f3ec;opacity:.98;
+    filter:drop-shadow(0 1px 3px rgba(0,0,0,.45))}
+  .reel .rtree .spark{fill:#fff8dc;animation:spk 2.4s ease-in-out infinite alternate}
+  .reel .rtree .lights circle{fill:#fff7d2;transform-box:fill-box;transform-origin:center;
+    animation:tw 1.9s ease-in-out infinite alternate;
+    filter:drop-shadow(0 0 5px rgba(255,242,190,.95))}
+  .reel .rtree .lights circle:nth-child(2n){animation-delay:.4s}
+  .reel .rtree .lights circle:nth-child(3n){animation-delay:.8s}
+  .reel .rtree .lights circle:nth-child(4n){animation-delay:1.2s}
+  .reel .rtree .lights circle:nth-child(5n){fill:#ffe9f2}
+  @keyframes spk{0%{opacity:.2;transform:scale(.6)}60%{opacity:1;transform:scale(1.12)}
+    100%{opacity:.55;transform:scale(.85)}}
+
+  @media (max-width:640px){
+    .reel .strip{padding:15px 0}
+    .reel .frames{height:clamp(104px,13.5vh,150px);gap:4px;padding:0 10px;animation-duration:26s}
+    .reel .strip::before,.reel .strip::after{height:5px}
+    .reel .strip::before{top:6px}
+    .reel .strip::after{bottom:6px}
+    .reel .rcap{bottom:-34px;font-size:7.5px;letter-spacing:.3em}
+    .reel .skip{top:18px;right:20px}
+  }
+  .reel.out .frames{animation-play-state:paused}
+  .reel .strip{will-change:auto}
+  @media (prefers-reduced-motion:reduce){.reel .frames{animation:none}}
+
+
+  /* 拼接：可拼的图并组陈列（缩略成组，点开放大） */
+  .sheet{columns:2;column-gap:12px;margin:0 0 26px}
+  .sheet.c3{columns:3}
+  .sheet figure{margin:0 0 12px;break-inside:avoid;-webkit-column-break-inside:avoid}
+  .sheet .box{aspect-ratio:auto;background:transparent;box-shadow:0 16px 34px -30px rgba(25,28,32,.42)}
+  .sheet .box img{height:auto;object-fit:contain;clip-path:none}
+  .sheet .cap{margin-top:8px}
+  .scap{display:flex;align-items:center;gap:12px;margin:0 0 14px;
+    font-family:var(--mono);font-size:9px;letter-spacing:.26em;color:var(--ink-32)}
+  .scap::after{content:"";flex:1;height:1px;background:var(--line)}
+  .night .scap{color:rgba(242,238,230,.34)}
+  .night .scap::after{background:rgba(242,238,230,.14)}
+  /* 四宫格：等高等框，整幅不裁 */
+  .q4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,1.8vw,18px);margin:0 0 32px}
+  .q4 figure{margin:0}
+  .q4 .box{aspect-ratio:4/5;background:#fff;box-shadow:0 16px 34px -30px rgba(25,28,32,.45)}
+  .q4 .box img{height:100%;width:100%;object-fit:contain;clip-path:none}
+  .q4 .box:hover img{transform:none}
+  .q4 .cap{margin-top:9px}
+
+  /* 主体等大并置：以等高对齐，主体大小自然一致 */
+  .eq{display:flex;flex-wrap:wrap;gap:clamp(22px,4vw,58px);align-items:flex-start;
+    justify-content:center;margin:0 0 86px}
+  .eq figure{margin:0;min-width:0;flex:0 1 auto}
+  .eq .box{background:transparent;box-shadow:none;aspect-ratio:auto;overflow:visible}
+  .eq .box img{height:clamp(290px,31vw,430px);width:auto;max-width:100%;object-fit:contain;
+    clip-path:none;box-shadow:0 18px 40px -32px rgba(25,28,32,.42)}
+  .eq .box:hover img{transform:none}
+
+  /* 画作 → 展签的引线 */
+  .linkarrow{display:flex;align-items:center;justify-content:center;color:var(--ink-32);flex:none}
+  .linkarrow svg{width:clamp(26px,3.2vw,50px);height:auto;display:block}
+  .endnote.big p{font-size:clamp(28px,4vw,46px);letter-spacing:.1em;line-height:1.5}
+
+  /* 参差：单张的位置与宽度 */
+  .solo-l{width:min(720px,86%);margin:0 auto var(--gy) 0}
+  .solo-r{width:min(720px,86%);margin:0 0 var(--gy) auto}
+  .solo-c{width:min(640px,88%);margin:0 auto var(--gy)}
+  .solo-n{width:min(520px,74%)}
+  .solo-w{width:min(900px,94%)}
+
+  /* 电影感对称并置 */
+  .cine{display:grid;grid-template-columns:1fr 1fr;gap:clamp(8px,1.4vw,14px);
+    align-items:end;margin:0 0 var(--gy)}
+  .cine figure{margin:0}
+  .cine .box{aspect-ratio:4/5;background:transparent;box-shadow:0 18px 40px -34px rgba(25,28,32,.45)}
+  .cine .box img{width:100%;height:100%;object-fit:contain;clip-path:none}
+  .cine .box:hover img{transform:none}
+
+  /* 圆形 / 椭圆画框 */
+  .disc{width:clamp(280px,40vw,470px);aspect-ratio:1;border-radius:50%;overflow:hidden;
+    background:var(--paper);position:relative;
+    box-shadow:0 26px 54px -34px rgba(25,28,32,.55),inset 0 0 0 1px rgba(25,28,32,.1);
+    cursor:zoom-in}
+  .disc img{width:100%;height:100%;object-fit:cover;object-position:50% 50%;
+    opacity:1;clip-path:none;display:block}
+  .disc.oval{aspect-ratio:4/3}
+  .discrow{display:flex;flex-wrap:wrap;gap:clamp(26px,5vw,80px);align-items:center;
+    justify-content:center;width:max-content;max-width:100%;margin:0 auto var(--gy)}
+  .discrow figure{margin:0}
+  .discrow figure:nth-child(2){margin-top:clamp(18px,5vw,58px)}
+
+  /* 作品与标题：标题落在画面外的空白 */
+  .titlecase{display:grid;grid-template-columns:minmax(0,1fr) minmax(180px,.55fr);
+    gap:clamp(26px,4.4vw,64px);align-items:center;margin:0 0 var(--gy)}
+  .titlecase .tt{font-family:var(--serif-cn);font-weight:400;
+    font-size:clamp(21px,2.5vw,33px);line-height:1.65;letter-spacing:.03em;color:var(--ink)}
+  .titlecase .ts{margin-top:14px;font-family:var(--mono);font-size:9.5px;
+    letter-spacing:.28em;color:var(--ink-32)}
+
+  /* 错落对 */
+  .stag{display:grid;grid-template-columns:1.12fr .88fr;gap:clamp(18px,3.6vw,54px);
+    align-items:start;margin:0 0 var(--gy)}
+  .stag figure{margin:0}
+  .stag .down{margin-top:clamp(26px,7vw,92px)}
+
+  /* 展览标题块 */
+  .exh{margin:0 0 calc(var(--gy) * 1.05);max-width:760px}
+  .exh .ex-k{display:flex;align-items:center;gap:12px;font-family:var(--mono);
+    font-size:9px;letter-spacing:.34em;color:var(--a1,var(--sun))}
+  .exh h2{margin:16px 0 0;font-family:var(--serif-cn);font-weight:400;
+    font-size:clamp(24px,3.3vw,42px);line-height:1.4;letter-spacing:.05em;color:var(--ink)}
+  .exh .ex-en{margin-top:12px;font-size:11px;letter-spacing:.14em;color:var(--ink-32)}
+  .exh svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1}
+  .exh .ex-mark{margin-top:22px;color:var(--a1,var(--sun));opacity:.7}
+
+  /* 亮灯圣诞树 */
+  .xtree{width:clamp(66px,7vw,94px);height:auto;flex:none;overflow:visible;
+    filter:drop-shadow(0 14px 22px rgba(31,79,54,.18))}
+  .xtree .glow{filter:drop-shadow(0 0 7px rgba(255,238,170,.95))}
+  .xtree .lights circle{fill:#fff7d2;transform-box:fill-box;transform-origin:center;
+    animation:tw 1.9s ease-in-out infinite alternate}
+  .xtree .lights circle:nth-child(2n){animation-delay:.35s}
+  .xtree .lights circle:nth-child(3n){animation-delay:.7s}
+  .xtree .lights circle:nth-child(4n){animation-delay:1.05s}
+  .xtree .lights circle:nth-child(5n){fill:#ffe6f0}
+  @keyframes tw{0%{opacity:.18;transform:scale(.55)}60%{opacity:1;transform:scale(1.15)}
+    100%{opacity:.75;transform:scale(.9)}}
+  .endnote.big p{font-family:"Songti SC","Noto Serif CJK SC",Georgia,serif;
+    font-style:italic;font-weight:300;font-size:clamp(31px,4.8vw,56px);
+    letter-spacing:.2em;line-height:1.4;position:relative;
+    transform:skewX(-8deg) rotate(-1.4deg);transform-origin:left bottom}
+  .endnote.big p::after{content:"";position:absolute;left:.06em;right:1.9em;bottom:-.16em;height:.5em;
+    border-bottom:1px solid rgba(25,28,32,.28);border-radius:0 0 60% 40%/0 0 100% 100%;
+    transform:rotate(-.8deg)}
+
+  .local{position:relative}
+  .local::after{content:"局部";position:absolute;left:0;top:0;padding:3px 7px;
+    background:rgba(248,247,244,.86);font-family:var(--mono);font-size:8.5px;letter-spacing:.16em;
+    color:var(--ink-52)}
+  .night .local::after{background:rgba(14,16,20,.8);color:rgba(242,238,230,.5)}
+  /* 年度报告：缩小、上下错落 */
+  .annual{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,44px);
+    align-items:start;margin-top:clamp(40px,6vh,76px);max-width:760px}
+  .annual .doc{margin:0;max-width:100%}
+  .annual .doc+.doc{margin-top:clamp(38px,7vw,88px)}
+  /* 开屏标题：放在胶片上下的暗场里 */
+  .reel .rtitle{position:absolute;left:0;right:0;top:clamp(46px,11vh,120px);text-align:center;z-index:3}
+  .reel .rtitle .rk{font-family:var(--serif-cn);font-size:clamp(21px,2.6vw,34px);font-weight:400;
+    letter-spacing:.2em;color:rgba(242,238,230,.92);text-indent:.2em}
+  .reel .rtitle .ry{margin-top:16px;font-family:var(--mono);font-size:9px;letter-spacing:.46em;
+    color:rgba(242,238,230,.4)}
+
+
+  /* 批注模式：?review=1 时给每张图一块编号，方便直接说位置 */
+  .idx{display:none}
+  body.review figure,body.review .annual,body.review .endnote,body.review .dh{position:relative}
+  body.review .idx{display:inline-flex;align-items:center;position:absolute;top:8px;left:8px;z-index:6;
+    padding:2px 7px;background:rgba(12,14,18,.74);color:#f2eee6;border:1px solid rgba(255,255,255,.18);
+    font-family:var(--mono);font-size:9px;letter-spacing:.14em;pointer-events:none;
+    backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px)}
+  body.review .dh .idx,body.review .endnote .idx{top:-4px;left:-6px;background:rgba(226,180,120,.92);
+    color:#241d14;border-color:rgba(0,0,0,.12)}
+  .rlegend{display:none}
+  body.review .rlegend{display:block;position:fixed;left:22px;bottom:22px;z-index:99;
+    padding:9px 13px;background:rgba(12,14,18,.8);color:#f2eee6;font-family:var(--mono);
+    font-size:9.5px;letter-spacing:.14em;line-height:1.9;border:1px solid rgba(255,255,255,.14);cursor:pointer}
+  body.review .rlegend b{font-weight:500;color:#e2b478}
+
+  section[id],header[id]{scroll-margin-top:70px}
+  .rv{opacity:0;transform:translateY(22px);transition:opacity 1s var(--ease),transform 1.1s var(--ease)}
+  .rv.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .rv{opacity:1;transform:none}.box img{opacity:1;clip-path:none}
+    html{scroll-behavior:auto}
+  }
+
+  @media(max-width:1080px){
+    .wrap{padding:0 30px}
+    .r4{grid-template-columns:1fr 1fr}
+    .dh{grid-template-columns:1fr;row-gap:6px}
+    .dh .route{grid-column:1}
+    .hero .coords{display:none}
+    .vlabel{writing-mode:horizontal-tb}
+  }
+  @media(max-width:640px){
+    .wrap{padding:0 20px}
+    .nav{padding:16px 20px}
+    .nav.on{padding:12px 20px}
+    .navcur{font-size:8px;letter-spacing:.18em}
+    .mark{font-size:9px;letter-spacing:.12em}
+    .marks{inset:16px}
+    .hero{min-height:64svh;padding:76px 0 18px}
+    .hero-foot{padding-top:32px}
+    .hero .kick{letter-spacing:.22em;margin-bottom:10px;font-size:11px}
+    .hero .light{width:48%;right:-16%}
+    .dh .route{font-size:clamp(10px,2.75vw,13px);letter-spacing:0}
+    .sheet.docs{columns:1}
+    .q4{gap:8px}
+    .eq{flex-direction:column;gap:20px}
+    .eq figure{width:100%}
+    .eq .box img{height:auto;width:100%}
+    .linkarrow{transform:rotate(90deg);margin:2px 0}
+    .solo-l,.solo-r,.solo-c,.solo-n,.solo-w{width:100%}
+    .titlecase{grid-template-columns:1fr;gap:14px}
+    .stag{grid-template-columns:1fr;gap:18px}
+    .stag .down{margin-top:0}
+    .poprow .pop{width:min(42vw,232px)}
+    .poprow figure:nth-child(1)::after{left:2%;top:-8px}
+    .poprow figure:nth-child(2)::after{bottom:-6px}
+    .duo{gap:10px}
+    .duo.frame .box{padding:6px}
+    .duo.sink figure:nth-child(2){margin-top:16px}
+    .discrow{gap:0}
+    .disc{width:min(68vw,300px)}
+    .discrow figure:nth-child(1) .disc{width:min(62vw,272px)}
+    .discrow figure:nth-child(2){margin-left:-14vw}
+    .discrow figure:nth-child(2) .disc{width:min(50vw,216px);margin-top:12vw}
+    .platecase .plate{left:12px;right:auto;top:12px;max-width:76%;padding:9px 12px}
+    .note{width:100%}
+    .tagcut{right:10%;bottom:15%;width:min(46%,320px);margin:0}
+    .gal.b{grid-template-columns:1fr 1fr;align-items:start}
+    .gal.b figure:nth-child(2){grid-column:1/-1;order:-1}
+    .livegap{height:96px}
+    .annual{gap:12px}
+    .annual .doc+.doc{margin-top:34px}
+    .reel .rtitle{top:clamp(40px,9vh,80px)}
+    .split{grid-template-columns:1fr;gap:18px}
+    .split-note{padding-bottom:0}
+    .tl a b{font-size:10px;letter-spacing:.1em}
+    .tl a span{font-size:10px;letter-spacing:.02em}
+    :root{--g:14px}
+    .r2,.r3{grid-template-columns:1fr 1fr}
+    .day{padding:62px 0 22px}
+    .band-art{height:86px;margin-bottom:30px}
+    .doc{margin-bottom:64px}
+    .row,.hofan{margin-bottom:56px}
+    .endnote{margin-bottom:44px}
+    footer.wrap{padding-top:16px;padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+    .lb .pv,.lb .nx{width:38px;height:38px;font-size:13px}
+    .lb .pv{left:10px}.lb .nx{right:10px}
+  }
+
+  /* ===== 第 18 轮：漫画模块 / 歌词 / 何藩文字 / 跑步数据 / 午餐线 / 双碗 / 结尾 ===== */
+  .comicmod{position:relative;margin:0 0 var(--gy);padding:clamp(16px,2.6vw,30px) clamp(14px,2.6vw,30px) clamp(20px,3.2vw,34px);
+    border:1px solid var(--line);background:linear-gradient(180deg,rgba(255,255,255,.55),rgba(255,255,255,0))}
+  .cm-top{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:9px;
+    letter-spacing:.3em;color:var(--ink-32);margin-bottom:clamp(12px,2vw,20px)}
+  .cm-top i{flex:1;height:1px;background:var(--line)}
+  .comicmod .duo{margin:0}
+  .cm-bridge{margin:clamp(16px,2.6vw,26px) 0 clamp(8px,1.4vw,14px);text-align:center;color:var(--a1)}
+  .cm-bridge svg{width:min(240px,54%);height:26px;display:inline-block;vertical-align:middle;
+    fill:none;stroke:currentColor;stroke-width:1.1;stroke-linecap:round}
+  .cm-bridge span{display:block;margin-top:4px;font-family:var(--mono);font-size:9px;
+    letter-spacing:.4em;color:var(--ink-52)}
+  .cm-title{margin:0;font-family:var(--serif-cn);font-weight:400;
+    font-size:clamp(21px,3vw,38px);letter-spacing:.1em;line-height:1.5}
+  .cm-sub{margin:6px 0 0;font-family:var(--mono);font-size:9px;letter-spacing:.28em;color:var(--ink-32)}
+
+  .lyric{margin:16px 0 0;font-family:var(--serif-cn);font-size:clamp(12px,1.3vw,14px);
+    line-height:2;letter-spacing:.06em;color:var(--ink-52)}
+
+  .hfnote{display:grid;grid-template-columns:minmax(0,.4fr) minmax(0,1fr);
+    gap:clamp(14px,3vw,40px);align-items:end;margin:0 0 var(--gy)}
+  .hfnote figure{margin:0}
+  .hftxt{margin:0 0 8px;display:flex;flex-direction:column;gap:7px}
+  .hftxt span{font-family:var(--serif-cn);font-size:clamp(18px,2.2vw,26px);letter-spacing:.18em;color:var(--ink)}
+  .hftxt em{font-family:var(--mono);font-style:normal;font-size:10px;letter-spacing:.34em;color:var(--a1)}
+  .hftxt i{font-family:var(--mono);font-style:normal;font-size:9px;letter-spacing:.2em;color:var(--ink-32)}
+
+  .rundata{max-width:820px;margin:0 auto var(--gy);color:var(--a1)}
+  .rd-top{display:flex;align-items:center;gap:12px;font-family:var(--mono);font-size:9px;
+    letter-spacing:.28em;color:var(--ink-32);margin-bottom:6px}
+  .rd-top i{flex:1;height:1px;background:var(--line)}
+  .rundata svg{display:block;width:100%;height:clamp(96px,12vw,150px)}
+
+  .lunchline{height:112px;margin:6px 0 clamp(18px,3vw,32px);color:var(--a1);opacity:.55}
+  .lunchline svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;stroke-width:1;
+    stroke-linecap:round;stroke-linejoin:round;vector-effect:non-scaling-stroke}
+
+  .bowlpair{display:grid;grid-template-columns:56% 44%;gap:clamp(8px,2vw,24px);
+    max-width:880px;margin:0 auto var(--gy);align-items:start}
+  .bowlpair figure{margin:0;position:relative}
+  .bowlpair .bp2{margin-top:clamp(40px,8vw,96px);justify-self:end}
+  .bowlpair .qcap{grid-column:1/-1;text-align:center;margin:10px 0 0}
+
+  .finale{position:relative;margin:clamp(8px,2vh,22px) 0 0;padding-top:clamp(10px,3vw,30px)}
+  .fin-art svg{display:block;width:100%;height:clamp(150px,22vw,260px);fill:none;color:var(--ink);
+    stroke:currentColor;stroke-width:1;opacity:.42;stroke-linecap:round;stroke-linejoin:round}
+  .fin-side{position:absolute;top:clamp(4px,2vw,24px);left:0;display:flex;align-items:center;
+    gap:10px;font-family:var(--mono);font-size:8.5px;letter-spacing:.32em;color:var(--ink-32)}
+  .fin-side i{width:24px;height:1px;background:var(--line)}
+  .fin-seal{position:absolute;right:6%;top:clamp(-4px,1vw,12px);width:clamp(38px,5vw,52px);
+    height:clamp(38px,5vw,52px);border:1.5px solid rgba(178,92,78,.6);border-radius:50%;
+    display:grid;place-items:center;font-family:var(--serif-cn);font-size:clamp(16px,2.1vw,22px);
+    color:rgba(178,92,78,.76);transform:rotate(-5deg);letter-spacing:0}
+
+  .hero-intro{position:relative;margin-bottom:clamp(14px,2.6vh,30px)}
+  .hero-intro .band{position:relative;height:clamp(70px,9.5vh,108px);margin:0 0 12px;
+    color:var(--ink);opacity:.42}
+  .hero-intro .band svg{display:block;width:100%;height:100%;fill:none;stroke:currentColor;
+    stroke-width:1;vector-effect:non-scaling-stroke;stroke-linecap:round;stroke-linejoin:round}
+  .hero-intro p{margin:0;font-family:var(--serif-cn);font-size:clamp(12.5px,1.4vw,16px);
+    letter-spacing:.08em;line-height:1.9;color:var(--ink-52)}
+  .hero-intro .sig{margin-top:7px;font-family:var(--mono);font-size:9px;
+    letter-spacing:.34em;color:var(--ink-32)}
+
+  @media(max-width:640px){
+    .comicmod{padding:14px 12px 18px}
+    .hfnote{grid-template-columns:1fr;align-items:start}
+    .hftxt{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 12px;margin:0 0 12px}
+    .bowlpair{grid-template-columns:1fr;gap:14px}
+    .bowlpair .bp1{width:80%}
+    .bowlpair .bp2{width:68%;margin-top:-8px}
+    .lunchline{height:86px}
+    .rundata svg{height:110px}
+    .fin-side{position:static;margin-bottom:8px}
+    .fin-seal{top:-8px;right:2%}
+    .fin-art svg{height:172px}
+    .hero-intro .band{height:76px;opacity:.46}
+  }
+
+  /* ===== 背景音乐按钮 ===== */
+  #bgmBtn.bgm-btn{position:fixed !important;right:max(16px,env(safe-area-inset-right));
+    bottom:max(22px,calc(env(safe-area-inset-bottom) + 18px));z-index:2147483000 !important;
+    width:52px !important;height:52px !important;padding:0 !important;box-sizing:border-box !important;
+    display:grid !important;place-items:center !important;overflow:visible !important;
+    border:1.2px solid rgba(194,148,89,.85) !important;border-radius:50% !important;
+    background:
+      radial-gradient(circle at 32% 24%, rgba(255,255,255,.95) 0 12%, rgba(255,255,255,0) 34%),
+      radial-gradient(circle at 50% 46%, #fdfcf9 0%, #f1eee6 52%, #ded9cd 100%) !important;
+    box-shadow:0 8px 22px rgba(25,28,32,.16), 0 0 0 1px rgba(255,255,255,.7) inset,
+      0 0 14px rgba(194,148,89,.22) !important;
+    color:#23272b !important;cursor:pointer !important;-webkit-tap-highlight-color:transparent;
+    transition:transform .25s ease, box-shadow .25s ease}
+  #bgmBtn.bgm-btn:active{transform:scale(.92)}
+  #bgmBtn.bgm-btn.is-playing{animation:bgmGlow 2.6s ease-in-out infinite}
+  .bgm-icon{width:23px;height:23px;display:block;filter:drop-shadow(0 1px 0 rgba(255,255,255,.6))}
+  .bgm-wave{transform-box:fill-box;transform-origin:center;opacity:0}
+  .is-playing .bgm-wave-1{animation:bgmWave 2.2s ease-in-out infinite;opacity:1}
+  .is-playing .bgm-wave-2{animation:bgmWave 2.2s ease-in-out .4s infinite;opacity:.6}
+  .bgm-slash{display:none}
+  .bgm-btn:not(.is-playing) .bgm-wave{display:none}
+  .bgm-btn:not(.is-playing) .bgm-slash{display:block}
+  .bgm-star{position:absolute;top:-10px;left:50%;transform:translateX(-50%);font-size:13px;
+    line-height:1;color:#c29459;text-shadow:0 0 7px rgba(194,148,89,.6),0 1px 1px rgba(0,0,0,.12)}
+  .bgm-dot{position:absolute;right:-1px;top:2px;width:8px;height:8px;border-radius:50%;
+    background:radial-gradient(circle at 32% 28%, #f6dfae, #c29459 62%, #9a7134);
+    box-shadow:0 0 6px rgba(194,148,89,.6)}
+  .bgm-spark{position:absolute;color:#c29459;text-shadow:0 0 6px rgba(194,148,89,.55);
+    pointer-events:none;animation:bgmTwinkle 3s ease-in-out infinite;opacity:.5}
+  .bgm-spark-1{left:-7px;top:8px;font-size:10px}
+  .bgm-spark-2{right:-8px;top:19px;font-size:9px;animation-delay:.6s}
+  .bgm-spark-3{left:5px;bottom:-7px;font-size:8px;animation-delay:1.2s}
+  .bgm-spark-4{right:6px;bottom:-8px;font-size:10px;animation-delay:1.8s}
+  @keyframes bgmGlow{
+    0%,100%{box-shadow:0 8px 22px rgba(25,28,32,.16),0 0 0 1px rgba(255,255,255,.7) inset,0 0 12px rgba(194,148,89,.3)}
+    50%{box-shadow:0 8px 24px rgba(25,28,32,.18),0 0 0 1px rgba(255,255,255,.7) inset,0 0 26px rgba(194,148,89,.62)}
+  }
+  @keyframes bgmTwinkle{0%,100%{opacity:.2;transform:scale(.75)}50%{opacity:.85;transform:scale(1.1)}}
+  @keyframes bgmWave{0%,100%{opacity:.3;transform:scale(.92)}50%{opacity:1;transform:scale(1.06)}}
+  @media(max-width:480px){
+    .top{bottom:84px;right:20px;width:38px;height:38px}
+    #bgmBtn.bgm-btn{width:48px !important;height:48px !important;
+      right:max(14px,env(safe-area-inset-right));
+      bottom:max(16px,calc(env(safe-area-inset-bottom) + 14px))}
+    .bgm-icon{width:21px;height:21px}
+  }
+  @media (prefers-reduced-motion: reduce){
+    #bgmBtn.bgm-btn,#bgmBtn.bgm-btn *{animation:none !important;transition:none !important}
+  }
+  @media(max-width:380px){.mark span{display:none}}
+
+  .box{background-size:cover;background-position:50% 50%;background-repeat:no-repeat}
+</style>
+<noscript><style>.reel{display:none!important}</style></noscript>
+<style>
+/* ===== 音乐开关长在圣诞树上：不画喇叭，用「音符往上飘」表示这里有声音 ===== */
+#bgmBtn{display:none !important}
+
+/* 右下角常驻小树：很小一棵，浮动 + 呼吸光，音符从树梢飘出来 */
+.bgm-tree{position:fixed;right:17px;bottom:calc(16px + env(safe-area-inset-bottom));
+  width:34px;z-index:90;cursor:pointer;-webkit-tap-highlight-color:transparent;
+  opacity:0;pointer-events:none;transition:opacity .6s ease}
+body.tree-on .bgm-tree{opacity:1;pointer-events:auto}
+.bgm-tree::after{content:'';position:absolute;inset:-16px}
+.bgm-tree .bgm-tree-float{position:relative;animation:treeFloat 5.2s ease-in-out infinite;will-change:transform;
+  filter:drop-shadow(0 4px 9px rgba(24,64,44,.18))}
+.bgm-tree svg{display:block;width:100%;height:auto;overflow:visible;transition:transform .25s ease}
+.bgm-tree:active .bgm-tree-float{transform:scale(.9)}
+.bgm-tree::before{content:"";position:absolute;left:50%;top:50%;width:210%;height:210%;
+  transform:translate(-50%,-50%);border-radius:50%;pointer-events:none;
+  background:radial-gradient(circle,rgba(255,208,128,.5) 0%,rgba(255,216,155,.16) 42%,rgba(255,224,175,0) 68%);
+  animation:treeGlow 3s ease-in-out infinite}
+.bgm-tree.is-playing::before{animation-duration:2s;
+  background:radial-gradient(circle,rgba(255,232,165,.78) 0%,rgba(255,224,140,.22) 44%,rgba(255,224,140,0) 70%)}
+.bgm-tree .ribbon{stroke:#f6f3ec;stroke-width:2.4;fill:none;stroke-linecap:round}
+.bgm-tree .ribbonk,.bgm-tree .bow{fill:#f6f3ec}
+.bgm-tree .lights circle{fill:#fff7d2;transform-box:fill-box;transform-origin:center;
+  animation:tw 1.9s ease-in-out infinite alternate}
+.bgm-tree .lights circle:nth-child(2n){animation-delay:.35s}
+.bgm-tree .lights circle:nth-child(3n){animation-delay:.7s}
+.bgm-tree .lights circle:nth-child(4n){animation-delay:1.05s}
+.bgm-tree .spark{fill:#fff8dc;animation:spk 2.4s ease-in-out infinite alternate}
+.bgm-tree.is-playing .lights circle{fill:#fffdf0}
+
+/* 音符：小树梢上一直在飘，播放时飘得更快 */
+.bgm-tree .bgm-note{position:absolute;right:-7px;top:-10px;width:12px;height:12px;pointer-events:none}
+.bgm-tree .bgm-note i{position:absolute;left:0;bottom:0;display:block;width:11px;height:11px;opacity:0;
+  animation:noteRise 4.4s ease-in-out infinite}
+.bgm-tree .bgm-note i:nth-child(2){left:2px;width:8px;height:8px;animation-delay:2.2s}
+.bgm-tree .bgm-note svg{width:100%;height:100%;color:#a8762c;
+  filter:drop-shadow(0 0 3px rgba(255,205,120,.85))}
+.bgm-tree.is-playing .bgm-note i{animation-duration:3.2s}
+.bgm-tree.is-playing .bgm-note svg{color:#c9922f}
+
+/* 开屏里那棵大树就是开关 */
+.reel .rtree{cursor:pointer;-webkit-tap-highlight-color:transparent;transition:transform .3s ease}
+.reel .rtree:active{transform:translateX(-50%) scale(.96)}
+.reel .rtree > svg{transition:filter .5s ease;animation:treeBreathe 4.4s ease-in-out infinite}
+.reel .rtree.is-playing > svg{filter:drop-shadow(0 0 18px rgba(255,214,140,.3))}
+.reel .rtree .rtree-notes{position:absolute;left:calc(100% - 34px);top:-12px;width:30px;height:36px;pointer-events:none}
+.reel .rtree .rtree-notes i{position:absolute;left:0;bottom:0;display:block;width:14px;height:14px;opacity:0;
+  animation:noteRise 3.8s ease-in-out infinite}
+.reel .rtree .rtree-notes i:nth-child(2){left:7px;width:11px;height:11px;animation-delay:1.25s}
+.reel .rtree .rtree-notes i:nth-child(3){left:-5px;width:9px;height:9px;animation-delay:2.5s}
+.reel .rtree .rtree-notes svg{width:100%;height:100%;display:block;color:#ffd88b;
+  filter:drop-shadow(0 0 7px rgba(255,205,125,.9))}
+.reel .rtree.is-playing .rtree-notes i{animation-duration:2.6s}
+
+@keyframes noteRise{
+  0%{opacity:0;transform:translate(0,3px) scale(.75) rotate(-7deg)}
+  18%{opacity:.95}
+  62%{opacity:.75}
+  100%{opacity:0;transform:translate(6px,-26px) scale(1.06) rotate(7deg)}}
+@keyframes treeBreathe{0%,100%{transform:scale(1)}50%{transform:scale(1.022)}}
+@keyframes treeFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-4px)}}
+@keyframes treeGlow{0%,100%{opacity:.32;transform:translate(-50%,-50%) scale(.9)}
+                    50%{opacity:.62;transform:translate(-50%,-50%) scale(1.08)}}
+</style>
+</head>
+<body>
+<div class="reel" id="reel">
+  <div class="rtitle">
+    <p class="rk">胖虎の旅行札记</p>
+    <p class="ry">2026 · SHANGHAI</p>
+  </div>
+  <div class="strip">
+    <div class="frames">
+      <figure><img fetchpriority="high" decoding="async" src="reel_1.webp" alt=""></figure>
+      <figure><img fetchpriority="high" decoding="async" src="reel_2.webp" alt=""></figure>
+      <figure><img fetchpriority="high" decoding="async" src="reel_3.webp" alt=""></figure>
+      <figure><img decoding="async" src="reel_4.webp" alt=""></figure>
+      <figure><img decoding="async" src="reel_5.webp" alt=""></figure>
+      <figure><img decoding="async" src="reel_6.webp" alt=""></figure>
+      <figure><img decoding="async" src="reel_7.webp" alt=""></figure>
+      <figure><img decoding="async" src="reel_8.webp" alt=""></figure>
+      <figure><img decoding="async" src="reel_9.webp" alt=""></figure>
+      <figure aria-hidden="true"><img decoding="async" src="reel_1.webp" alt=""></figure>
+      <figure aria-hidden="true"><img decoding="async" src="reel_2.webp" alt=""></figure>
+      <figure aria-hidden="true"><img decoding="async" src="reel_3.webp" alt=""></figure>
+      <figure aria-hidden="true"><img decoding="async" src="reel_4.webp" alt=""></figure>
+      <figure aria-hidden="true"><img decoding="async" src="reel_5.webp" alt=""></figure>
+      <figure aria-hidden="true"><img decoding="async" src="reel_6.webp" alt=""></figure>
+      <figure aria-hidden="true"><img decoding="async" src="reel_7.webp" alt=""></figure>
+      <figure aria-hidden="true"><img decoding="async" src="reel_8.webp" alt=""></figure>
+      <figure aria-hidden="true"><img decoding="async" src="reel_9.webp" alt=""></figure>
+    </div>
+    <span class="rcap">12.25 — 12.27 · THREE DAYS</span>
+    <div class="rtree" data-bgm-toggle role="button" tabindex="0" aria-label="播放背景音乐" aria-pressed="false">
+    <svg viewBox="0 0 140 206">
+      <defs>
+        <linearGradient id="tgr" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#6ec089"/><stop offset=".55" stop-color="#349259"/>
+          <stop offset="1" stop-color="#18543a"/>
+        </linearGradient>
+        <radialGradient id="tgl" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#fff2bd" stop-opacity=".6"/>
+          <stop offset="1" stop-color="#fff2bd" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <ellipse cx="70" cy="118" rx="76" ry="86" fill="url(#tgl)"/>
+      <path d="M70 20 102 76H38z" fill="url(#tgr)"/>
+      <path d="M70 50 116 118H24z" fill="url(#tgr)"/>
+      <path d="M70 84 128 164H12z" fill="url(#tgr)"/>
+      <rect x="62" y="164" width="16" height="18" rx="3" fill="#8b5f3b"/>
+      <path d="M70 8l3 8.6 9.1 1-6.9 6 2.2 8.9L70 28.2l-7.4 4.3 2.2-8.9-6.9-6 9.1-1z" fill="#ffd76a"/>
+      <g fill="#fff7d2" class="lights">
+        <circle cx="70" cy="40" r="2.2"/><circle cx="58" cy="62" r="2.2"/>
+        <circle cx="84" cy="64" r="2.2"/><circle cx="46" cy="100" r="2.2"/>
+        <circle cx="72" cy="94" r="2.2"/><circle cx="97" cy="104" r="2.2"/>
+        <circle cx="40" cy="140" r="2.2"/><circle cx="64" cy="132" r="2.2"/>
+        <circle cx="92" cy="140" r="2.2"/><circle cx="110" cy="154" r="2.2"/>
+        <circle cx="56" cy="154" r="2.2"/><circle cx="80" cy="150" r="2.2"/>
+        <circle cx="66" cy="78" r="1.8"/><circle cx="88" cy="84" r="1.8"/>
+        <circle cx="54" cy="88" r="1.8"/><circle cx="78" cy="116" r="1.8"/>
+        <circle cx="98" cy="126" r="1.8"/><circle cx="50" cy="122" r="1.8"/>
+        <circle cx="70" cy="144" r="1.8"/><circle cx="30" cy="156" r="1.8"/>
+      </g>
+      <path class="ribbon" d="M34 154C50 136 96 104 110 70"/>
+      <path class="ribbon" d="M108 154C94 136 48 104 34 70"/>
+      <path class="bow" d="M70 103l-16-6v13z"/>
+      <path class="bow" d="M70 103l16-6v13z"/>
+      <path class="ribbon" d="M66 108c-7 11-15 17-25 21"/>
+      <path class="ribbon" d="M74 108c7 11 15 17 25 21"/>
+      <circle class="ribbonk" cx="70" cy="103.4" r="3.1"/>
+      <g class="spark">
+        <path d="M34 70l1.6 4.6 4.6 1.6-4.6 1.6L34 82.4l-1.6-4.6-4.6-1.6 4.6-1.6z"/>
+        <path d="M104 60l1.4 4 4 1.4-4 1.4-1.4 4-1.4-4-4-1.4 4-1.4z"/>
+        <path d="M22 116l1.2 3.4 3.4 1.2-3.4 1.2-1.2 3.4-1.2-3.4-3.4-1.2 3.4-1.2z"/>
+        <path d="M124 142l1.5 4.2 4.2 1.5-4.2 1.5-1.5 4.2-1.5-4.2-4.2-1.5 4.2-1.5z"/>
+        <path d="M16 88l1.3 3.6 3.6 1.3-3.6 1.3L16 97.8l-1.3-3.6-3.6-1.3 3.6-1.3z"/>
+        <path d="M118 96l1.3 3.4 3.4 1.3-3.4 1.3-1.3 3.4-1.3-3.4-3.4-1.3 3.4-1.3z"/>
+        <path d="M96 32l1.2 3.2 3.2 1.2-3.2 1.2L96 40.8l-1.2-3.2-3.2-1.2 3.2-1.2z"/>
+      </g>
+    </svg>
+      <span class="rtree-notes" aria-hidden="true"><i><svg viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="7.6" cy="17.3" rx="4.3" ry="3.3" transform="rotate(-18 7.6 17.3)"/><rect x="10.5" y="3" width="2" height="14.6"/><path d="M12.5 3c4.3.6 6.5 2.9 6.5 6.1 0 1.2-.4 2.3-1 3.1.3-2.5-1.4-4.6-5.5-5.4z"/></g></svg></i><i><svg viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="7.6" cy="17.3" rx="4.3" ry="3.3" transform="rotate(-18 7.6 17.3)"/><rect x="10.5" y="3" width="2" height="14.6"/><path d="M12.5 3c4.3.6 6.5 2.9 6.5 6.1 0 1.2-.4 2.3-1 3.1.3-2.5-1.4-4.6-5.5-5.4z"/></g></svg></i><i><svg viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="7.6" cy="17.3" rx="4.3" ry="3.3" transform="rotate(-18 7.6 17.3)"/><rect x="10.5" y="3" width="2" height="14.6"/><path d="M12.5 3c4.3.6 6.5 2.9 6.5 6.1 0 1.2-.4 2.3-1 3.1.3-2.5-1.4-4.6-5.5-5.4z"/></g></svg></i></span>
+  </div>
+  </div>
+
+  <button class="skip" id="reelskip" type="button" aria-label="跳过开屏">跳过 ›</button>
+</div>
+
+<div class="prog"><i></i></div>
+
+<nav class="nav" id="nav">
+  <a class="mark" href="#top">胖虎の旅行札记<span>·</span>2026</a>
+  <span class="navcur" id="navcur">DAY 01 · 12.25</span>
+</nav>
+
+<header class="hero" id="top">
+  <div class="sky"></div>
+  <div class="shade"></div>
+  <div class="light"></div>
+  <div class="light b"></div>
+  <div class="grain"></div>
+  <div class="marks"><i></i><i></i><i></i><i></i></div>
+  <div class="coords">31°14′N · 121°29′E</div>
+  <div class="wrap">
+    <div class="hero-intro">
+      <div class="band" aria-hidden="true">
+        <svg viewBox="0 0 1000 200" preserveAspectRatio="xMidYMax meet">
+          <path d="M0 186h1000"/>
+          <path d="M690 186 736 112M786 186 748 112M742 186V112"/>
+          <circle cx="742" cy="86" r="22"/>
+          <path d="M742 108V62M733 62h18"/>
+          <circle cx="742" cy="48" r="11"/>
+          <path d="M742 37V10M735 10h14"/>
+          <path d="M110 186c0-30 46-44 92-44s92 14 92 44"/>
+          <path d="M110 186h184M158 142v44M254 142v44"/>
+          <path d="M360 186v-46h96v46M360 140 408 118l48 22"/>
+          <path d="M380 186v-30h12v30M424 186v-30h12v30"/>
+          <path d="M500 186v-22h46v22M500 164h46M523 164v-8"/>
+          <path d="M566 186v-34h34v34M583 152v-10"/>
+          <path d="M618 186v-16h54v16M618 170h54"/>
+          <path d="M648 154 662 140 676 154"/>
+        </svg>
+      </div>
+      <p data-slot="T12">再次靠近这座懂生活，会生活的城市。</p>
+      <div class="sig" data-slot="T13">SHANGHAI · 2026 WINTER</div>
+    </div>
+    <div class="hair"></div>
+    <nav class="tl" aria-label="日期索引">
+      <a href="#d1" data-sec="d1" data-cur="DAY 01 · 12.25"><i></i><b>12.25</b></a>
+      <a href="#n" data-sec="n" data-cur="DAY 01 · 夜"><i></i><b>夜</b></a>
+      <a href="#d2" data-sec="d2" data-cur="DAY 02 · 12.26"><i></i><b>12.26</b></a>
+      <a href="#d3" data-sec="d3" data-cur="DAY 03 · 12.27"><i></i><b>12.27</b></a>
+    </nav>
+    <div class="hero-foot">
+      <div class="meta" data-slot="T00"><span>Shanghai</span><span>2026.12.25 — 12.27</span><span>Three Days</span></div>
+      <h1 data-slot="T01">
+        <span class="l1">上海，侬好</span>
+      </h1>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 12.25 ===== -->
+<section class="day" id="d1" style="--a1:#b07a45;--wash:rgba(212,166,112,.13)">
+  <div class="wrap">
+    <div class="dh rv">
+      <div class="date" data-slot="T03a">12.25</div>
+      <div class="rail"><i></i><span>DAY 01</span></div>
+      <p class="route" data-slot="T04">海纯小弄堂 → 中国漫画百年回眸巡展 → 盈盈餐厅 → 阿岳演唱会</p>
+    </div>
+
+    <div class="band-art rv" aria-hidden="true">
+      <svg viewBox="0 0 1000 112" preserveAspectRatio="xMidYMax meet">
+        <path d="M180 112V57h210M610 57h210v55"/>
+        <path d="M390 57 500 24 610 57"/>
+        <path d="M430 112V66h140v46"/>
+        <path d="M500 112V66"/>
+        <circle cx="480" cy="90" r="5"/><circle cx="520" cy="90" r="5"/>
+        <path d="M200 72v14M236 72v14M272 72v14M308 72v14M344 72v14M380 72v14"/>
+        <path d="M620 72v14M656 72v14M692 72v14M728 72v14M764 72v14M800 72v14"/>
+      </svg>
+    </div>
+
+    <div class="q4 rv">
+      <figure><div class="box" data-id="s03_hours" data-cap="别忘了带走自己的亲生孩子" style="background-image:url(data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBACdASoYACAAPxF2sVCsJ6SisAgBgCIJbACdACHZdg4oxglgcMWeyvgCUrAA/t5zqIe2ehZ7f24RG6T22eXBJ2aQ4vnyL78s9ec+QPJPbiDrmoiNcvljp3gbt/b5/0/pcxHm7P8G9SZIeXduTkU9E51RGmMyJPUKWmaHjTjAFk+dDn3jvjE5nD2kZh7XbQVS7+33JgpQjO++kAA=);background-size:cover;background-position:50% 50%"><img decoding="async" src="s03_hours.webp" alt="营业时间与提示"></div>
+        <figcaption class="cap">别忘了带走自己的亲生孩子</figcaption></figure>
+      <figure><div class="box" data-id="s03_eelcraft" data-cap="一家讲究的社区餐馆" style="background-image:url(data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAADwBACdASoYACAAPxF4sVIsJySisBgIAYAiCWYAnTNkBPgEIiTbvPuFMv7WeSdnkAAA/mTNrPMPieroYlRssuN6OVlYh/f6x7gOzEsm8wgEE9n4vS6gZ/3M2B0/3uNbDbSAC2mR/tRO93gqNgpM2pQlYQj2nUjWU6zUIuqhpW9BiAAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s03_eelcraft.webp" alt="黄鳝划丝工艺"></div>
+        <figcaption class="cap">一家讲究的社区餐馆</figcaption></figure>
+      <figure><div class="box" data-id="s03_wall" data-cap="老板开店操碎了心" style="background-image:url(data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACQBgCdASoYACAAPxF2slKsJySisBgIAYAiCWwAnTKDyAHauwHP2gXYn3u11l0QW+6ukw2EAXFZxuXlvywAAP63IINybTDVzWCApdQ9+92ydY7af1xtKK4TbLFkac9vqedLbFa9D92ej8722U4Egaci6n5n0r4IQHu6foZ4LNEWwgtGzgQff1P8gnE/xX6bjtBvYcVUOOQ6YRBxU+utMFeop7lHLyVSnx2jzNlrsOpnbw46JnRRIcvvaJRd2/bTUE1ghgAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s03_wall.webp" alt="店里的告示与菜单"></div>
+        <figcaption class="cap">老板开店操碎了心</figcaption></figure>
+      <figure><div class="box" data-id="s03_smoke" data-cap="支持禁烟" style="background-image:url(data:image/webp;base64,UklGRo4AAABXRUJQVlA4IIIAAABQBQCdASoYACAAPwVwrFArpqQit/VYAXAgiWMAAK62hlnAK9UgDYyGeZdJvYoW4A/fIgAA/ulUBHvN+8tu288E+6cmRE4bM0524A5A/cbzpn6/udmrP+6RNtpxRVpq4dQw8pdcibL/btqx4TIukOufioEHBmfHT8k3vTVVsG60YAAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s03_smoke.webp" alt="抽烟，去室外！"></div>
+        <figcaption class="cap">支持禁烟</figcaption></figure>
+    </div>
+
+    <div class="row r2 rv" style="width:min(880px,100%);margin-bottom:calc(var(--gy) * .9)">
+      <figure class="p34"><div class="box" data-id="s02_eel" data-cap="半斤鳝丝面" style="background-image:url(data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAABQBgCdASoYACAAPxFsr1EsJaQisBgMAYAiCWgAtsmMlVm7DT+CfqNA1QxJlmuecyFfqB5qMGgZqscAAAD+31CPgPKMDUqH9IQb+NmNPI4il3ySutO1oL2HhANRFXCQZFjq0l26LLYVVT3FtBGix0U5XXIMUmZVmoss6I8MxBn8PfHya3jOQioglrKKPvKmMG9GGMUQ5aOy0n2mLSPJtF1R06bROhBHV8ll1vPKQhyMkPQ9sd/i4id4Fsh2VLyQEiV+yX/vXghaqgK8HCsfsBIEoRiBs2gA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s02_eel.webp" alt="鳝丝面"></div>
+        <figcaption class="cap">半斤鳝丝面</figcaption></figure>
+      <figure class="p34"><div class="box" data-id="s02_xlb" data-cap="烫嘴小笼包" style="background-image:url(data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAACQBQCdASoYACAAPxFysFAsJqSisAgBgCIJZgCxHxs6DCmDFsj33rR4S+g+7XM/PrrLGTmQYAD+5y9KrgFhVSmKOG3gha9OodF2E3goyIJ3Bwpyakwx7XlzJKlOEK0NX7gqwv/dd4JHOpdgbOCq2L6nUaL8aYxvSupNSQynZXCJqOkUv0KS8AbDQFutfVaNLOstqVkAoOsIQecxdTWPi88x/wutP9Shh3WL1duiD0LZAp6IWcKcrYPQlev3sgFrq/GvpPsv21CBclS/qonI6iolOvSQAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s02_xlb.webp" alt="小笼包"></div>
+        <figcaption class="cap">烫嘴小笼包</figcaption></figure>
+    </div>
+
+    <div class="comicmod rv">
+      <div class="cm-top"><span>OPENING</span><i></i><span>序 幕</span></div>
+      <div class="duo star cm-pair">
+        <figure><div class="box" data-id="k01_wukong" data-cap="大闹天宫" style="background-image:url(data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAACwBgCdASoYAB4APxFurVAsJiQisAgBgCIJbAC3AUEKB/AOfbsklG+REw2Ue8lrkpL2pcjCc9B68ztB3aidAAD8NKVrqQ/u1MZMibXeiHVIE3ahEYdiUrXIBQQBIOGX9t+kwXsTweJHOBDRR661tRm+glYLe4K8jjCnI7CImk+SS91pkpQ2cggIY0vUcYFjyBpHjZssMmQ/X5Q1cqF7Xlk5opjtnlSDuavU/t4XRhf6//7p9NMq9Oomlgw78vweXCbrWoFTDXU8u+fRbtG3Hj2mhJkuzqf8EYJOW26PfIR/rxHb+zsWF1Jl082w0NCdERxtlBaH1RcGPduMh5enrRvwNEiPN573S3gUnbS+uoc2ufB1Rm8AAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="k01_wukong.webp" alt="门窗贴 一"></div></figure>
+        <figure><div class="box" data-id="k02_pop" data-cap="三毛流浪记" style="background-image:url(data:image/webp;base64,UklGRioBAABXRUJQVlA4IB4BAAAwBgCdASoYACAAPwlsqVArpiOisAwBcCEJbACdMoEUlkSWKVALpC1IlmDU+3bFrFpJ84ccBsIs/PgAAP5H5vSvBBPgML86+ztnZ3HhwQErPMirw3GkoJ8xbw2rtypEM3/89uo24zMPu2TcZD3S6lq+TWPVO8wl5+GfpvQLz9OUT0UrYacpPvemsltKmXmIFb5UqaMi+/2rc1dYt7xBXhlILpAOh6V37q1MbtXB1t+vVgArXGrQuN5jtHk+BEoEAa11NqGFtOldkOl77HWvOs8onNpawqnQF8xJcluMAB6cp7xmBblTn5xniyXJE/hcmfuh5cz6uids/yOp1qODieCKb0PNCpPqA7NE5bvDSF3aE1bE4o3e/Z3XpfctAAAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="k02_pop.webp" alt="门窗贴 二"></div></figure>
+      </div>
+      <div class="cm-bridge" aria-hidden="true">
+        <svg viewBox="0 0 260 26" preserveAspectRatio="xMidYMid meet">
+          <path d="M0 13h96"/><path d="M110 6 130 20 150 6"/><path d="M164 13h96"/>
+        </svg>
+        <span>翻 开 一 本 老 画 册</span>
+      </div>
+      <h2 class="cm-title">中国漫画百年回眸</h2>
+      <p class="cm-sub">EXHIBITION · SHANGHAI</p>
+    </div>
+
+    <div class="duo frame rv">
+      <figure><div class="box" data-id="k03_feng_moon" data-cap="人散后，一钩新月天如水" style="background-image:url(data:image/webp;base64,UklGRs4AAABXRUJQVlA4IMIAAAAwBQCdASoYAB8APxF6uFMsJ6WiqAqpgCIJZQAAkFHbJ5yV6BdNWfjAjslJmjAbDARwAADODOQWQJjM+TNnnYCfD5Q7ySp//V2XJYJVe+709XoQwdN4GY2iLbBl6zGSvzLna2wAplx+/RVCLsTvLfyDbAwj+IOP2hl8aMLZAjSy6RozMQQMgM8Aokfr8+q4Eil/W3rirUunJu0lUEua1JsBT3WGF04OZsnC/y2A0UhIAnPB1DjxOLwqs1+3iiDnwwAAAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="k03_feng_moon.webp" alt="人散后，一钩新月天如水"></div>
+        <figcaption class="cap">人散后，一钩新月天如水</figcaption></figure>
+      <figure><div class="box" data-id="k04_feng_spring" data-cap="一年之计在于春" style="background-image:url(data:image/webp;base64,UklGRggBAABXRUJQVlA4IPwAAABQBQCdASoYACIAPxGAuVYsJ6WjpWmZgCIJZACdMsD8znAAeOzPcK55xpohdRZsjQIIDwAAyv+ZBNwWAL5PpODhgA5Yr+zKhCemUeQSKvSLGRumoc41PMs9NzM9tcutyTJcj4diK0UTikxq61YYUy8OHYWrZA1p3AyazHQYrwjeFAfbSKEhCtvG+6XNWmqqZVesKqvYhW2MWPQWU4Cs2uBPbwJIC/JgtpLL2+IurrYIHUBvsrmbsY23PH6jaRy5K18bT6S65lSETeR85G+pDoDnZ++ftVjhb+hfW2mdmEmrJpJ0f33A8Vi/qkCZe+E2n7LEEp37XvfMG5YAAAA=);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="k04_feng_spring.webp" alt="一年之计在于春"></div>
+        <figcaption class="cap">一年之计在于春，1934</figcaption></figure>
+    </div>
+
+    <div class="duo sink rv">
+      <figure><div class="box" data-id="s05_faces" data-cap="《城市百相》1986" style="background-image:url(data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADQBACdASoYACAAPv1uqlArJyQit/qoAWAfiWwAnTKEfAgpO/c28o3qpOFaUZOYAAD+iz10HmbtKVfugray/ImeSHIN1TsP1hSebe141fU9JCzcnbTBxmH8/aVFOZmZTqIcmeTpOJGOmyUw+/pH7lw7iXoSqMfG5dRmgcBaIzV0KJ+PrOQYTbjVrbIzO6ayAAA=);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s05_faces.webp" alt="城市百相"></div>
+        <figcaption class="cap">《城市百相》1986</figcaption></figure>
+      <figure><div class="box" data-id="s05_dogs" data-cap="《一对小花狗》1982" style="background-image:url(data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAADQBQCdASoYACAAPxFyrlAsJqQisAgBgCIJbACdMoSBb3bJ/9I0BM3/93ksF07loFf4PGf+PKYAAP5RNJaIPvmMrcemD1lh7i/cpymAAXusau5C/9lWEbz0c1tCLjZ+O6hY/E7rGkKDqKQuN628DwUbJt3bfrOdoiwz9+YltnkiVunllXDodVkVgWj3W86vJkXU/11PrWXzHl0lJj0vJtX5J4WzMyDtYgKkyOF6IAAAAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s05_dogs.webp" alt="一对小花狗"></div>
+        <figcaption class="cap">《一对小花狗》1982</figcaption></figure>
+    </div>
+
+    <div class="platecase rv">
+      <div class="box" style="aspect-ratio:auto" data-id="s05_yu" data-cap="《李莲英：奴才在宫里怎么没见过?》1996">
+        <img decoding="async" loading="lazy" src="s05_yu.webp" alt="红墙前的黑白漫画"></div>
+      <div class="plate">
+        <p class="tt">李莲英：奴才在宫里怎么没见过？</p>
+        <p class="ts">于保勋 · 1996</p>
+      </div>
+    </div>
+
+    <div class="row r2 rv" style="width:min(900px,100%);margin-bottom:var(--gy)">
+      <figure class="p34"><div class="box" data-id="n10_pig_spring" data-cap="猪八戒游春" style="background-image:url(data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACQBQCdASoYACAAPxF6tVOsJ6UiqAqpgCIJaQALAEdlvHdDYIofORhLSYK/V88BMbcZg1EKAAD+1Q45NqBJ3DE3SJLeUZTnF5CwjPPSv7E1Tr8ryaTzdiB3oCYeSdc5vFKJMX+sTlHNW0FY+JuZA563XZpJlch7IxX16jX8D3/SfTuOyUybJguSnur3iRiw9W6xD/n9Zm7F7ceWXRaTcn5k2akskXBZWpu8tSDFdz8evZHw+M0pJJz5/gKGfWmfn+GMIAAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="n10_pig_spring.webp" alt="猪八戒游春"></div>
+        <figcaption class="cap">猪八戒游春</figcaption></figure>
+      <figure class="p34"><div class="box" data-id="n09_pig_night" data-cap="猪八戒夜市卖馄饨" style="background-image:url(data:image/webp;base64,UklGRvoAAABXRUJQVlA4IO4AAAAQBgCdASoYACAAPxF4t1MsJyWiqAqpgCIJaQALAEc9kA1obNkTL7/pA/rUqvesE8UiqNxoUEcDBgAA/t5lR6isVUYxjAraoZn0dxRCZCGP/oOr28wdLJ2XXrs/TI80NDfzAMc6M5p52CMSaf5UbCvxRgv4a4YJSfnZRQSMlZf/ZE+5nRI5EeJL3zuQlI35WHTrziSHYaSwG7uOk2lp0YpUuTMZWgS2arN/YIcBit94A7w3YtKhXkNAI1E85Nm8DCQmhhQm6+qRFtJwbEEBMe4apjqwNcUJXuHktHgcJb/f2WjbCq01cx2JD200IAAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="n09_pig_night.webp" alt="猪八戒夜市卖馄饨"></div>
+        <figcaption class="cap">猪八戒夜市卖馄饨</figcaption></figure>
+    </div>
+
+    <div class="note rv">
+      <span class="vr" aria-hidden="true"></span>
+      <div class="notebox">
+        <div class="box" data-id="n07_dazhan" data-cap="《武大郎开店》方成 1979" style="background-image:url(data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAACwBACdASoYACAAPxFysFAsJqSisAgBgCIJZwAAW+nyzi5rrX7JtjdwRYsRJtPgAP6LnCrO/oMliPTWnBk/+lqsOXBZs/CEzvt2Xm0+mQE9BQ8FxFaczMISyzLkDzkaaR1SzreyP73MtDxENTQ1VvRZwP+72s3gsVo/cNeFkRMNnE0mIOwkAAAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="n07_dazhan.webp" alt="武大郎开店"></div>
+        <figure class="tagcut">
+          <div class="box" style="aspect-ratio:auto" data-id="s05_fang" style="background-image:url(data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABwAwCdASoYAAcAPxF0sVAsJySisAgBgCIJZwAAOTiyuPo+1IAA/fAWZH++HLninixJ806fP5FgJwbLhivVQZvDivI5SszAmZzeLgAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s05_fang_tag.webp" alt="方成展签"></div>
+        </figure>
+      </div>
+    </div>
+
+    <div class="rv" style="width:min(860px,92%);margin:0 auto var(--gy)">
+      <div class="duo" style="margin:0">
+        <figure><div class="box" data-id="s06_ying" data-cap="盈盈餐厅" style="background-image:url(data:image/webp;base64,UklGRhIBAABXRUJQVlA4IAYBAABQBgCdASoYACAAPxF0r1AsJyQisAgBgCIJZgC1EIDz/xbNDVQFdsRdaufno8bQzR/q47IAq1ydE6EcgAD+zYNga5GauCG+IjjnSL7zGi6uPGA3bI6+pfCogVAvvHSMAwE1R7HTmqwiRB48Gi38x9cYxqnjW2toiuK6snoPRIZrN+zQ5rj/sBGWYFwM2hDBSdM423dq5EBMthOOX+kC+JME79wuk2RoVlRZMpuOHynilNyQ0GQRGZ49DpyqLSdShjiWs7Axj0hEreheQ7GhgCZ2GGuQzd0oFhVcdko/bXQd+2+mDG/YwPewH85I9blcR7qdEtGb1nuKLUmBf8xaCnE/U27bAAAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s06_ying.webp" alt="盈盈餐厅"></div></figure>
+        <figure><div class="box" data-id="s11_seafood" data-cap="一汤一饭，一瓶上海啤酒" style="background-image:url(data:image/webp;base64,UklGRhABAABXRUJQVlA4IAQBAACQBgCdASoYACAAPxF4slIsJySisBgIAYAiCWwAnTKDOgjQAKog43n0f5xr/kInRQL31pmaTpfTfuHjt3sAAPqK6Zvt2EAD5HVA01B4oCuVdaZbICGREKunY/sdUsBhhrcF44wxAiVqHDfleNKlxkbjTXONHRASXD5y6X1dajAVqY86gP7uXFawjoRZzuXieQWCRLoH91dmMZyUSKVyUHoUkUBlD5JplOzcdhTvsSzHCY2JHJMFbNJhVVVcdGqQmoSDZrPAe7IKlqOO3gnzsUm/W2A7Szo6WkCnbNtoORR5HrQNHt5cD2YySVu2x375PLKubXS+s1cTG1pH3JP1wNxckgAAAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s11_seafood.webp" alt="一桌菜"></div></figure>
+      </div>
+      <p class="qcap">吃盈盈餐厅，打麻将准赢</p>
+    </div>
+
+    <div class="livegap rv" aria-hidden="true">
+      <svg viewBox="0 0 1000 200" preserveAspectRatio="none">
+        <defs>
+          <linearGradient id="bm1" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#e9b37a" stop-opacity="0"/><stop offset="1" stop-color="#e9b37a" stop-opacity=".55"/>
+          </linearGradient>
+          <linearGradient id="bm2" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#d98aa3" stop-opacity="0"/><stop offset="1" stop-color="#d98aa3" stop-opacity=".5"/>
+          </linearGradient>
+          <linearGradient id="bm3" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#8fb6d6" stop-opacity="0"/><stop offset="1" stop-color="#8fb6d6" stop-opacity=".45"/>
+          </linearGradient>
+        </defs>
+        <g fill="url(#bm1)"><path class="bm" d="M470 200 610 0h34L530 200z"/></g>
+        <g fill="url(#bm2)"><path class="bm" d="M300 200 520 0h24L340 200z"/><path class="bm" d="M700 200 480 0h24L740 200z"/></g>
+        <g fill="url(#bm3)"><path class="bm" d="M120 200 400 0h20L170 200z"/><path class="bm" d="M880 200 600 0h20L830 200z"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 夜 ===== -->
+<section class="night" id="n">
+  <div class="wrap">
+    <div class="dh rv">
+      <div class="date" data-slot="T06a">跟着阿岳冲冲冲！</div>
+      <div class="rail"><i></i><span>12.25 · LIVE</span></div>
+      <p class="route" data-slot="T06c">「順著你自己的腳步」</p>
+    </div>
+
+    <figure class="rv" style="width:min(660px,100%);margin:0 0 22px">
+      <div class="box p34" data-id="n01_stadium"><img decoding="async" loading="lazy" src="n01_stadium.webp" alt="场馆外的夜色"></div>
+    </figure>
+
+    <div class="row r2 rv" style="width:min(940px,100%)">
+      <figure class="p34"><div class="box" data-id="s07_live_hello" data-cap="你好，上海" style="background-image:url(data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACQBQCdASoYACAAPxF+tlWsJ6SjKAgBgCIJbACxHtJvqs0AWfZZM4ZiA1KjkpzfapHm05oxUAD+95Sa2UzOygBiCBlGPy3Wqm1dXQQQxkpNiI5eg9ckCUv1dwn9T1Kiel+HDmcnzjNjLYf4pCHkkxfYcW6XBDj3imY51KijCQPJmhqOdJjfgaM1yYjyMJKSPVHQMBPUxa90P5ygTNkAy+j9lG45OsYqaEzlix7q5cLwBAAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s07_live_hello.webp" alt="你好上海"></div>
+        <figcaption class="cap">你好，上海</figcaption></figure>
+      <figure class="p34"><div class="box" data-id="s07_live_whale" data-cap="让情绪游弋" style="background-image:url(data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAAAwBACdASoYACAAPwFmqlArJaOit/qoAWAgCWQAuwBVyo/0VO8V+GdG5gAA/t0htOCvrtAYVF3LveHuwMtDx7CDdNknecToqmn6/Hb/rdUV6O68fIw2KMRkJRCsrmesGijPl6QqeDR3TrxpKhs2O+19AAA=);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s07_live_whale.webp" alt="鲸鱼"></div>
+        <figcaption class="cap">让情绪游弋</figcaption></figure>
+    </div>
+
+    <div class="row r2 rv" style="width:min(940px,100%)">
+      <figure class="p34" style="grid-column:1/-1;width:min(560px,100%);margin-left:auto"><div class="box" data-id="s07_live_fire" data-cap="圣诞夜 🎄 听张震岳" style="background-image:url(data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwBACdASoYACAAPxFwtFKsJaUisBgIAYAiCUAWHY0rIKhPrIwzCxw1Cu7TookW2QAA/vto5vD5vNPbAsG0iv67x01UinoT0HpUtVKCCNYa1It+nOPHMX1xrSer0tNILaOCUbW4a5JtT2dUStSyhRYU++miPsRGD7p8o9TmNZ0yGjBh/Oj0LGzbrI0SA+6qeCrHeiQAAAA=);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s07_live_fire.webp" alt="舞台"></div>
+        <figcaption class="cap">圣诞夜 🎄 听张震岳</figcaption></figure>
+    </div>
+
+    <div class="annual rv">
+      <figure class="doc">
+        <div class="dlabel">2026 年度报告 · 歌手</div>
+        <div class="box" data-id="s_annual_singer" data-cap="2026 年度歌手" style="background-image:url(data:image/webp;base64,UklGRv4AAABXRUJQVlA4IPIAAAAQBgCdASoYACkAPxF0sVOsJiQiqrgMAYAiCUAX2GXXdCF/K4oSd5GS7+GS+UEPVR9cv5I0F1iVbVgA+coG7Awl3lFwgK320nq3r1wehXfVfXX0Fkar0Zn1ie2h+51Bp3Sm55TV/K9DBqmZs6PxLmkLfpgZCxTcr7uVi8aI7tSI0+7Zg2nCluKZnetFdv4HoTKnstuICzRHYhp87nwFHNLMKidmV9ZJ1EyJo8xLPgCdsNEf6RdscnLf3/RcZTaCGLlmp8ODex+Mcapl5/GJm+GVubAFd/h+WhXuY6InYFm4ShuCpQN1PnrRhk8lnh0GesAAAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s_annual_singer.webp" alt="2026年度歌手"></div>
+        <p class="lyric">纵贯线兄弟姐妹！<br>出发啦<br>不要问那路在哪</p>
+      </figure>
+      <figure class="doc">
+        <div class="dlabel">2026 年度报告 · 专辑</div>
+        <div class="box" data-id="s_annual_album" data-cap="2026 年度专辑" style="background-image:url(data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAAAwBgCdASoYACsAPwVuqVArpqOitVgMAXAgiWYAgAwzpqACBGidNSNlOsFzSUY8HSzE5/HGBZL4Ts4AAO4SHvmNvEqHaO/U+9aCuv8R/z9+mf/62WUn3tpYwHGHwMd7yIWQRjIjx/osZtZ2YVu3OpB+3SIua4JJt7/YP+v4uTElPj7tCEHPxqi9tZDLAoKwyKZuJyiTyjh9vWYKvz+gPC/MOMKC0wbUzC00SEWUDwV6yP9ISjM6sH1iUidz76bT+LXsg9lXAXfX6O1ndLNAbbtF8AAAAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s_annual_album.webp" alt="2026年度专辑"></div>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 12.26 ===== -->
+<section class="day" id="d2" style="--a1:#3a6b5d;--wash:rgba(108,158,142,.12)">
+  <div class="wrap">
+    <div class="dh rv">
+      <div class="date" data-slot="T07a">12.26</div>
+      <div class="rail"><i></i><span>DAY 02</span></div>
+    </div>
+
+    <div class="band-art rv" aria-hidden="true" style="color:#b98a52;opacity:.42">
+      <svg viewBox="0 0 1000 112" preserveAspectRatio="xMidYMax meet">
+        <path d="M0 100h1000"/>
+        <path d="M64 84a78 18 0 0 0 156 0M64 84V70a78 18 0 0 1 156 0v14M64 70a78 18 0 0 0 156 0"/>
+        <path d="M118 62c-10-10 10-14 0-24s8-12 0-20"/>
+        <ellipse cx="122" cy="62" rx="26" ry="12"/><ellipse cx="176" cy="66" rx="20" ry="10"/>
+        <path d="M310 88c0-26 36-44 82-44s82 18 82 44"/>
+        <ellipse cx="392" cy="88" rx="82" ry="13"/>
+        <path d="M340 66c16-12 36-18 52-18M392 44c-8-8 8-12 0-20s6-10 0-16"/>
+        <path d="M700 36h84l-10 58h-64zM694 36h96M742 36 756 8"/>
+        <path d="M860 96c0-18 22-30 46-30s46 12 46 30M892 66 916 30M904 66 930 32"/>
+      </svg>
+    </div>
+
+    <div class="row r2 rv" style="width:min(880px,100%);margin-bottom:calc(var(--gy) * .9)">
+      <figure class="p34"><div class="box" data-id="s08_bing" data-cap="真香软蛋饼" style="background-image:url(data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAAAwBgCdASoYACAAPxFwrVAsJiQisAgBgCIJbACdMoSBCK7CNvW3hLkgJs+f7sjOdHLtj0pFJND5TKugAPchhT3j86VZl7YjpHoldn+sz8ogooQYIfxoKnXfzhi9kTigxoFoddup1zmswFcY/DUDco4sBdDqtP++Z2y6AV+sr8Ym0FXkmZUXxeCecdMxW6pGcgxPf48fBjO7NQU/vbt7VlqiZh4WPjMahlYvGAJWUVlduSqL7aU95wdkmzkkpMwh1eHglXJBbR7Ye8e1MZ6B2LPNt1rFQpjySn+dXL/8BTpIdTFYHk/r+iCYUXkHJ7IUVOi643YAAAA=);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s08_bing.webp" alt="软蛋饼"></div>
+        <figcaption class="cap">真香软蛋饼</figcaption></figure>
+      <figure class="p34"><div class="box" data-id="s08_coco" data-cap="真元巧克力奶" style="background-image:url(data:image/webp;base64,UklGRgoBAABXRUJQVlA4IP4AAADQBACdASoYACAAPwlwq1ArpqOisAwBcCEJbACo9BuyxmhR8VVzBIl+gis1IkBSgAD+r3o8E8Vbnn5ga96k9XdE6g61a9baTvX7ELKqpbYzf0zCZYXmTY5ZLD4tdh87++I9KmyLOLi4OeuF/IPbE5D6/5wi801gTdryqADBgfNWahs7tYINynNeNPdXfHMq6jRW+yH0pLKlmCr6i8kxeFt2X+h8k1Ug+wYUNM1LsCVu/EMb1DUjmpl4ZsqH5sJF4pKQxIMBtY1cwuFuoX4zlWgSA005r3otdTi3xLsTvC6r7bUnLllsDTDlD2V8Wv96gQunjh0EwpjmUqZqiYAAAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s08_coco.webp" alt="可可牛奶"></div>
+        <figcaption class="cap">真元巧克力奶</figcaption></figure>
+    </div>
+
+    <div class="band-art rv" aria-hidden="true" style="width:min(860px,94%);margin-left:auto;margin-right:auto">
+      <svg viewBox="0 0 1000 112" preserveAspectRatio="xMidYMax meet">
+        <path d="M40 98h920"/><path d="M40 106h920"/>
+        <path d="M40 98c0-46 90-76 220-76s220 30 220 76"/>
+        <path d="M520 98c0-46 90-76 220-76s220 30 220 76"/>
+        <path d="M120 98V47M200 98V30M280 98V34M360 98V54"/>
+        <path d="M120 60l80-32M120 78l160-46M200 46l80 52"/>
+        <path d="M600 98V47M680 98V30M760 98V34M840 98V54"/>
+        <path d="M600 60l80-32M600 78l160-46M680 46l80 52"/>
+      </svg>
+    </div>
+
+    <div class="exh rv">
+      <div class="ex-k">FOTOGRAFISKA · SHANGHAI</div>
+      <h2>再構香港：何藩與沙龍一代</h2>
+      <p class="ex-en">HONG KONG REFRAMED : FAN HO AND THE SALON GENERATION</p>
+      <svg class="ex-mark" viewBox="0 0 24 24"><path d="M12 2v20M2 12h20M4.9 4.9l14.2 14.2M19.1 4.9L4.9 19.1"/></svg>
+    </div>
+
+    <figure class="rv odd-line" style="width:min(600px,74%);margin:0 0 var(--gy) auto">
+      <div class="box" style="aspect-ratio:auto" data-id="n13_video" data-cap="何藩访谈" style="background-image:url(data:image/webp;base64,UklGRvAAAABXRUJQVlA4IOQAAADQBQCdASoYACAAPwlsqFArpaOisAwBcCEJagC7M48nAB5s/LedzVImmyVl+EFGFwKGBqztaKKQAP5/yM6nSCZE3zja/NDj4/zb8RYTgUF8E8vogMjAepV+vbC3fdw4myaLpO9YLvR4o6HPJUO+Xz8n3a/pNjt0h6O5W44nntFM0YOIdRXC/op5Jq7fdNMjzjMdm9oDpyx4Pv13wkvxPhNz+2mMfjPYmL2zNGEpL8C8GeHr0xfYJ7Qzci7cPrd+zfJSH3caIPUsjOvHDjk6cORHrjY+Z5HQVZC2k7Vz26zLjugAAAA=);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="n13_video.webp" alt="何藩访谈"></div>
+    </figure>
+
+    <figure class="rv odd-line" style="width:min(520px,64%);margin:0 auto var(--gy);padding-right:clamp(0px,6vw,90px)">
+      <div class="box" style="aspect-ratio:auto" data-id="c08_poster" data-cap="再構香港：何藩與沙龍一代" style="background-image:url(data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAAAwBQCdASoYACAAPxF8slGsKCSisBgIAYAiCWMAwzQtEFiXpAcjDv/zDnTodo+FOtffQADe1eNo7M9tTq75Hc/FyzMm4tPGI7OH+VYdWOTTPIneEMaSh+6CvBUuUBevZZUaqk/3ewoIRI1Ga+lCbjmQxg3/XQvYTwJB9qWg5EPOXpggY/MaHwAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="c08_poster.webp" alt="展览海报墙"></div>
+    </figure>
+
+    <figure class="rv" style="width:min(520px,62%);margin:0 0 var(--gy) auto">
+      <div class="box" style="aspect-ratio:auto" data-id="s09_hofan_arrow" data-cap="三人行" style="background-image:url(data:image/webp;base64,UklGRoQAAABXRUJQVlA4IHgAAAAwBQCdASoYACAAPxF8s1QsJ6QjKAqpgCIJZQDG9Gmj34wRLaOQ0OYUqjN7QrtYPa3uEAD+67Y06PKhdM913rHq76kEpkBTYJ8/OaYLgGtpUMEI32lZSUiRBNw+Af+Ko+rYu1LnaVQsHY2P+xmM62izM8Ops/AAAAA=);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s09_hofan_arrow.webp" alt="何藩 白墙坡道"></div>
+      <figcaption class="cap">三人行</figcaption>
+    </figure>
+
+    <figure class="rv" style="margin:0 0 var(--gy)">
+      <div class="box" style="aspect-ratio:auto" data-id="s09_hofan_windows" data-cap="人生舞台" style="background-image:url(data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwBACdASoYABIAPxF6s1IsKCSisBgIAYAiCWUAxNgQ66p92yddguSlk6AA/t51VyY3SAJafqKV0l+qp1kz7wLuKHmkmQXWjDExZyg3XLDpOmoBQKvyO0t/A/xIWRbVYUawvZshcvGgqK0GBs8IqFDg0lAAAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s09_hofan_windows.webp" alt="何藩 三扇窗"></div>
+      <figcaption class="cap">人生舞台</figcaption>
+    </figure>
+
+    <div class="hfnote rv">
+      <p class="hftxt"><span>何藩</span><em>FAN HO</em><i>1950s—60s　HONG KONG</i></p>
+      <figure><div class="box" style="aspect-ratio:auto" data-id="n16_patch" style="background-image:url(data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAADQBACdASoYABIAPxF+slQsKCQjKAqpgCIJZwDE2dwAeiEccqo+vFZZSwC+QWFPAAD+xytetUJzDpviNFdtXwnRizu46vuTUg38lBdgTtnZvILccAMdpfOptCRyiSO1YQpl2mH9n88xHhkZrl+gJbt9hhptG+DNHGy94ycNO5Y8qcB+valQpoHhybB9934LW1+gTbS3jhw8FyuuG6YPdfT5+GAbgAAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="n16_patch.webp" alt="墙与走过的人"></div></figure>
+    </div>
+
+    <div class="trip rv">
+      <figure class="p34"><div class="box" data-id="s09_hofan_green" style="background-image:url(data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAABQBQCdASoYACAAPxF8t1OsJ6WiqAqpgCIJZgCdADTwwjE/fR7Zq3SqZ6vJomOdHMHzSuAA/vKxr7ar1iL/m/QLrLrM35p9wAde2/ufisSod7nvOup3xfSGzhl3I3sgUg/uJQ0III7969JFwrxZmW4tkKsAarhsjv36TFNYnaxVuEv0SRMFy0Zw/TKKM7R5RsaNOe6SzQqKBY+GBet04S4n/a8WPJGPFqrbAAAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s09_hofan_green.webp" alt="绿墙"></div></figure>
+      <figure class="p34"><div class="box" data-id="s09_hofan_red" style="background-image:url(data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAABwBQCdASoYACAAPwVwrFArpqQit/VYAXAgiWYAuwB7XMrHYydOwGzF0K7HXscvJD6U1VcAAP78/4dNeakBYjFlfKhLIUf6nrKLLnIQv1EDCp7abDW7CNJb3I4uxQ2TEiUKmPdHV96fFzGDmZvrHqosgfnZgT1XwwilMxhuTAze8wisNJncI57HwAA=);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s09_hofan_red.webp" alt="红墙"></div></figure>
+      <figure class="p34"><div class="box" data-id="s09_hofan_blue" style="background-image:url(data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACQBQCdASoYACAAPxF6t1OsJ6WiqAqpgCIJbACdMoM/2+gDj3+nsga47xwfx0c0pZXeCSAAAAD+8rS6HAky0eglPWuaxekFBNQ4OrrLrunhTHmym3V12f5vO43I9eeB1Wacd3EUuZKYXFQSi7wYaP0YDrMSeQ1cHMQ9xJUjRwRHHRQ8i7pceItVNQ1zGhuOnDXUNnkGQoUQc6ghGAA=);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s09_hofan_blue.webp" alt="蓝墙"></div></figure>
+    </div>
+
+    <figure class="rv" style="width:min(720px,86%);margin:0 0 var(--gy) auto">
+      <div class="box" style="aspect-ratio:auto" data-id="n18_pair_ladder" style="background-image:url(data:image/webp;base64,UklGRtYAAABXRUJQVlA4IMoAAACQBQCdASoYACAAPxFyrFEsJqQisBgMAYAiCWoAs4QIAe214vmAjNFBd/e1wTqBTp/0ws89jAD+v+OAZ1yssXZ4bxuF8QHU9mZWfyJABjknkTpz55IV4dhz+tXuteZCRR42RPAnN/W00m3/tAq/YUL2q1n6yuWNqLwCsYEmnQUR4RisK0YnmJEbYzG/00hwL9XF8ur2c9J1PoddodV8GYVz/ciRwwcBBW9T5mKJT/QaAREEmFaLMWoeAEEu0YAGYbSfDRIzzk1acWAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="n18_pair_ladder.webp" alt="两幅装框作品"></div>
+    </figure>
+
+    <figure class="rv" style="width:min(720px,86%);margin:0 0 var(--gy) 0">
+      <div class="box" style="aspect-ratio:auto" data-id="n19_pair_moon" style="background-image:url(data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAACQBQCdASoYACAAPxF2slGsJySiqA1RgCIJZACdMoMulJeL6zQcSBIeyD6ilOQ1O0QIVSnTIAD+9oW8LwyDXNobCgkmu2zCEESrRIJUH23ZZO5jjvVHWFHDwBUOYz6+kxY4rrdI3jLLW7aq76myY+0gHdn0VK5asrKl8sTlt46EsSYpaKLFISht3K8L7dDZHgncW/C9lwUrinMYfh0Mr0Q14dRb6vXDqMeUBC+ouNwRrUAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="n19_pair_moon.webp" alt="两幅装框作品"></div>
+    </figure>
+
+    <div class="eq rv">
+      <figure><div class="box" data-id="n15_shadow" data-cap="Afternoon Shadow，1959" style="background-image:url(data:image/webp;base64,UklGRrYAAABXRUJQVlA4IKoAAAAwBQCdASoYACAAPxF2s1KsJqSisBgIAYAiCWgAqPQ0a6cTA3sotSRjBDmi21dxawDFAADhvgCQXmxUhA6z3hNPbIMlBUmkIsIuAgRySbixuWIxXOzfOIPPnBO5B6dUoRL+09f/1k4VFKeYs0boypGJClmuiZiJXHcAf4xQU3hzTGiNxkVOL8xgb+OYqq48bgVPtMrujJMCxOAmUbz5RiYovAYwbVZawwAAAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="n15_shadow.webp" alt="Afternoon Shadow"></div>
+        <figcaption class="cap">Afternoon Shadow，1959</figcaption></figure>
+      <figure><div class="box" data-id="n17_bund" data-cap="日暮途远" style="background-image:url(data:image/webp;base64,UklGRqwAAABXRUJQVlA4IKAAAACwBACdASoYACAAPxF2slCsJ6SisAgBgCIJQBibBDrqaGbZn3dVw8TQpU0bYOBgAP7i8muJPVfabmPIauX9JkGCac1rwzimUigqlVlhxRxL53mkM/c/DL0zooTG8iKWrmH1Dv1+zIr3+DAuBpQ1ebZJNVbLjvoOfvb8xope+hDuOZcdq3N/gIlM8LfR7TTtpXSUbkYrO0z3kRxRWyaFAAAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="n17_bund.webp" alt="日暮途远"></div>
+        <figcaption class="cap">日暮途远</figcaption></figure>
+    </div>
+
+    <div class="row r2 rv" style="width:min(880px,100%);margin-bottom:calc(var(--gy) * .95)">
+      <figure class="p34"><div class="box" data-id="s09_room" style="background-image:url(data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAAAQBQCdASoYACAAPxF8sVSsJ6QjKAqpgCIJYwCo9DTs2Xqq5GL+QQ9G2hjVcLwACNpAAP72h9MBqn+FvDf4Fzoesorv1yNdAaTIhyax7gUCpIkk+PX5dX0Bm3U1q6zWtuskRPJ4Pasia1ZUazJ3ncWM5TJsN6as+GwoBDwAdSBEHMWpjTeTOWSEvIlE07pYSAA=);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s09_room.webp" alt="展厅"></div></figure>
+      <figure class="p34"><div class="box" data-id="s09_hofan_navy" style="background-image:url(data:image/webp;base64,UklGRrAAAABXRUJQVlA4IKQAAACwBQCdASoYACAAPxF4sVIsJySisBgIAYAiCWYAnTMJ5bVKOy+pGpWibyS8jrqnFHzLnjve5TQA/vtpiWfoCIGaC6lfgF+tQ/Q+PO+qXl1I+lxowNRGs+2WWaR9SBeuPe2tctWYZ/lbWHYWsAsJQHK2Gk5+LVqp2pniMUfiWWFNYWYz+CrKkJfhUonn/aaniaWhY/2RYBrMO8ZR7ZjGmZ8NTLgAAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s09_hofan_navy.webp" alt="深蓝墙"></div></figure>
+    </div>
+
+    <figure class="rv" style="width:min(900px,94%);margin:0 0 var(--gy)">
+      <div class="box" style="aspect-ratio:auto" data-id="n14_dual_room" style="background-image:url(data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQBACdASoYABIAPwlwqVArpqOisAwBcCEJZwAAW+FuPNbr00tvfiveAAD+8MQqlk8MbEvCLRE4pR3ziUbLZ5RIFqojAFja+4Lk2B2l9aeBcB2KBZHTfQQ2A/NaAAAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="n14_dual_room.webp" alt="展厅"></div>
+    </figure>
+
+    <figure class="rv" style="width:min(760px,90%);margin:0 auto var(--gy)">
+      <div class="box" style="aspect-ratio:auto" data-id="s09_room2" style="background-image:url(data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAwBQCdASoYABIAPxF+slQsKCQjKAqpgCIJQBZ0JsAwqdCMqobyB5wWgF6p4mD2QtUAAAD+rTG/KNYWYdftsLsyt/EdWr7ZmyjodYLJ2gRsT3AdL+V2GgjC45gzdrLMO3p690FwG7n665WmT3oqQ8rXNFCbekLqzUAUjZ069+ibBUhuV8PS7S8COOdEAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s09_room2.webp" alt="展厅"></div>
+    </figure>
+
+    <div class="row r2 rv" style="width:min(900px,100%);margin-bottom:var(--gy)">
+      <figure class="p34"><div class="box" data-id="c05_storm" style="background-image:url(data:image/webp;base64,UklGRrgAAABXRUJQVlA4IKwAAABQBQCdASoYACAAPxFwtFMsJaSisBgIAYAiCUAZZYzCxlRVGxMKtuFBKikNr6ipkb3JqmQA/tIADWPAzAbZcyqwAxfki6mOEPtVCwHFbJPbvbHZUeagv0y7H6lN6JYKbqVwsgfYB/YBxnPCNvG4nFrCE3w+o9WwJ5mTeUF7TjGHrOdpSQ3RKMDtzmgFuPLLWdF9oudc1guguQN0ci0/bzPLRv3tOjQar0j+AAAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="c05_storm.webp" alt="展厅作品"></div></figure>
+      <figure class="p34"><div class="box" data-id="c06_cloud" style="background-image:url(data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAAAwBQCdASoYACAAPv1wq1ArJyQit/qoAWAfiWMAxNgh4WkxVW7M5S+qLvvFeYHLRZ7gmAD+8qqUtFayLMnVrSsPEFEz6/54IlbslL8NhV4u6uUSJ+wbLm5JMrEDbxVSrfjSxui/iaAz1Nvxrep0xDEaQGJO8skhF1SHN8/sXA3wq6W6t06tcg5S1JH5gwdAnOC5haZklUXwAAAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="c06_cloud.webp" alt="展厅作品与说明牌"></div></figure>
+    </div>
+
+    <figure class="rv" style="width:min(880px,92%);margin:0 0 var(--gy) auto">
+      <div class="box" style="aspect-ratio:auto" data-id="c09_street" style="background-image:url(data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACQBQCdASoYACAAPxFyrlAsJqQisAgBgCIJZAAAO0BGsAbfO8bg0FWXAVELHAjVKCWdTHlTAAD+hzRdVweUaBP0YBg091Rs+sF9KP5Sw4N73RQhHOjDkVImiG5fJeb09Hcvl3qRUkP0Hlwnmw716mvk+k+xboMrXDn17DkqGlp6zlObAaMHjg/Tt7T/G4FoChN+awBT2GIqYn5ZyOs+Wm3DjjNWcd4egs7rjezpQ52bviFE2Fc8zhYan6wGU8cLxQXfRlAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="c09_street.webp" alt="夜里的街"></div>
+    </figure>
+
+    <div class="endnote rv">
+      <i></i>
+      <p data-slot="T09">记忆，在光影之间定格</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 12.27 ===== -->
+<section class="day" id="d3" style="--a1:#4b7f99;--wash:rgba(122,172,198,.14)">
+  <div class="wrap">
+    <div class="dh rv">
+      <div class="date" data-slot="T10a">12.27</div>
+      <div class="rail"><i></i><span>DAY 03</span></div>
+      <p class="route" data-slot="T11">黄浦江绿道 → 小网海鲜面 → 八角屿咖啡</p>
+    </div>
+
+    <div class="band-art rv" aria-hidden="true">
+      <svg viewBox="0 0 1000 112" preserveAspectRatio="xMidYMax meet">
+        <path d="M0 96h1000"/>
+        <path d="M96 96V46 M87 75 96 69M105 75 96 69 M90 85 96 79M102 85 96 79 M134 96V38 M125 70 134 64M143 70 134 64 M128 82 134 76M140 82 134 76 M172 96V50 M163 77 172 71M181 77 172 71 M166 86 172 80M178 86 172 80 M210 96V40 M201 71 210 65M219 71 210 65 M204 82 210 76M216 82 210 76 M248 96V46 M239 75 248 69M257 75 248 69 M242 85 248 79M254 85 248 79 M286 96V36 M277 69 286 63M295 69 286 63 M280 81 286 75M292 81 286 75 M324 96V52 M315 78 324 72M333 78 324 72 M318 87 324 81M330 87 324 81 M362 96V42 M353 72 362 66M371 72 362 66 M356 83 362 77M368 83 362 77 M400 96V48 M391 76 400 70M409 76 400 70 M394 85 400 79M406 85 400 79"/>
+        <path d="M520 96c0-24 32-38 78-38s78 14 78 38"/>
+        <path d="M520 96h156M556 74v22M640 74v22M598 58v38"/>
+        <path d="M700 96v-30h96v30M700 66 748 50l48 16"/>
+        <path d="M714 96V82h16v14M766 96V82h16v14"/>
+        <path d="M836 96h84M836 96V58h84v38M836 80h84M878 58V42"/>
+      </svg>
+    </div>
+
+    <div class="runband rv" aria-hidden="true">
+      <svg viewBox="0 0 720 104" preserveAspectRatio="xMidYMid meet" fill="none" stroke="currentColor" stroke-linecap="round">
+        <path d="M8 84h704" stroke-width="1" opacity=".4"/>
+        <path d="M8 92h704" stroke-width="1" opacity=".16"/>
+        <g class="spd" stroke-width="1" opacity=".28">
+          <path d="M96 46h34"/><path d="M110 34h30"/><path d="M88 58h22"/>
+          <path d="M300 40h34"/><path d="M314 28h30"/><path d="M292 52h22"/>
+          <path d="M504 34h34"/><path d="M518 22h30"/><path d="M496 46h22"/>
+        </g>
+        <g stroke-width="2" class="runners">
+          <g transform="translate(168,72)">
+            <circle cx="0" cy="-30" r="5" stroke-width="1.6"/>
+            <path d="M1 -25 -3 -8"/>
+            <path d="M-3 -8 -14 4M-3 -8 10 2"/>
+            <path d="M0 -22 -11 -16M0 -22 12 -18"/>
+          </g>
+          <g transform="translate(372,72)">
+            <circle cx="0" cy="-30" r="5" stroke-width="1.6"/>
+            <path d="M1 -25 -3 -8"/>
+            <path d="M-3 -8 -13 5M-3 -8 11 1"/>
+            <path d="M0 -22 -10 -15M0 -22 11 -19"/>
+          </g>
+          <g transform="translate(576,72)">
+            <circle cx="0" cy="-30" r="5" stroke-width="1.6"/>
+            <path d="M1 -25 -4 -9"/>
+            <path d="M-4 -9 -12 6M-4 -9 12 3"/>
+            <path d="M0 -23 -12 -17M0 -23 12 -20"/>
+          </g>
+        </g>
+        <path d="M648 78h40" stroke-width="1" opacity=".2"/>
+        <path d="M676 72l10 6-10 6" stroke-width="1.2" opacity=".3"/>
+      </svg>
+    </div>
+
+    <figure class="rv" style="width:min(700px,86%);margin:0 auto var(--gy)">
+      <div class="box p34" data-id="s12_run" data-cap="江边绿道"><img decoding="async" loading="lazy" src="s12_run.webp" alt="江边绿道"></div>
+      <figcaption class="cap">江边绿道</figcaption>
+    </figure>
+
+    <div class="rundata rv">
+      <div class="rd-top"><span>RUN</span><i></i><span>晨跑 · 黄浦江绿道</span></div>
+      <svg viewBox="0 0 900 180" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          <linearGradient id="rdfill" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0" stop-color="#4b7f99" stop-opacity=".26"/>
+            <stop offset="1" stop-color="#4b7f99" stop-opacity="0"/>
+          </linearGradient>
+        </defs>
+        <g stroke="currentColor" stroke-width="1" opacity=".16">
+          <path d="M0 160h900"/>
+          <path d="M60 160v-9M150 160v-5M240 160v-9M330 160v-5M420 160v-9M510 160v-5M600 160v-9M690 160v-5M780 160v-9M870 160v-5"/>
+        </g>
+        <path d="M0 160C60 150 90 120 150 118S240 96 300 104 390 74 450 82 540 60 600 66 690 92 750 78 840 52 900 58L900 160Z" fill="url(#rdfill)" stroke="none"/>
+        <path d="M0 160C60 150 90 120 150 118S240 96 300 104 390 74 450 82 540 60 600 66 690 92 750 78 840 52 900 58"
+              fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+        <circle cx="900" cy="58" r="3.4" fill="currentColor"/>
+      </svg>
+    </div>
+
+    <div class="lunchline rv" aria-hidden="true">
+      <svg viewBox="0 0 1000 118" preserveAspectRatio="xMidYMax meet">
+        <path d="M0 102h1000" opacity=".35"/>
+        <path d="M262 42h224c0 34-16 54-42 60l7 14h-154l7-14c-26-6-42-26-42-60Z"/>
+        <path d="M262 42h224"/>
+        <path d="M282 54c14 9 32 9 46 0M350 54c12 8 26 8 40 0M404 54c12 8 24 8 36 0M456 54c10 7 22 7 30 0"/>
+        <path d="M300 8c-7-9 7-13 0-22M364 6c-7-11 7-15 0-24M428 8c-7-9 7-13 0-22"/>
+        <path d="M556 98 724 18M584 106 752 26"/>
+        <path d="M724 18c16 20 6 38 18 56s8 22 16 30"/>
+        <path d="M752 26c14 18 4 34 14 50s8 20 14 28" opacity=".7"/>
+        <path d="M812 96c22-8 44-8 66 0M820 106c20-6 40-6 60 0" opacity=".55"/>
+      </svg>
+    </div>
+
+    <div class="bowlpair rv">
+      <figure class="bp1"><div class="box" data-id="c04_noodle" style="background-image:url(data:image/webp;base64,UklGRiIBAABXRUJQVlA4IBYBAABQBwCdASoYACAAPxFwr1AsJiQisAgBgCIJbACdMoMroaVGAwswbwLhyduR1uY9CcYlwzydyb7N5IDae3g9o07uhtoQAP5fVV3M44dR/S6v82mrz5/LeKg93Zb7k6meOps7viNmUHRZxrS4SnGoQXadShFnn+lwVCGyRtImLjR1y42Q557Z5/SlHDZm+FpI2RJVE3jJJTgfJJgr22ItLAA843HAjEZEJjG/OPaEws8mHKFQI/Ehh3io5pPp37lHWjYOVgq8sTrFoaaDvyonzLGaoDwhd+yF2StTUUD1Pnb+jIdGr14y2QwMVEmCXm0udd0aVRgUe0aD4cmDYUZXxqck1/S7Y7vZYSkFMrjVl7vXj8J9cBAAAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="c04_noodle.webp" alt="砂锅海鲜面"></div></figure>
+      <figure class="bp2"><div class="box" data-id="s16_noodle" style="background-image:url(data:image/webp;base64,UklGRhwBAABXRUJQVlA4IBABAAAwBgCdASoYACAAPxFwr1AsJiQisAgBgCIJbACdMuufDnbZoIIAKq9xZ4dZl/K0GOzKHeTMg6LuAAwAAPlmavQK/YecQNKOrgUDkRxzbGF0Ls6muW/VYe7fCMqULIoOR63w68hCGecZJBcBx8w1aigMwICxt2IDeJknX94e9sEMR+ZI7IeLiTK4yAbXyqsp9hEJntyrtp2f8/7RhJQRRCpibiURGi78fK42wfuYujJz/KpST5HwFyWLPJf1eP8MZPJWBrWhDLZWcGOrwwfhQjniYdwpnH/v3Fb2oKEA7MTCYj5NTiMqfLMBprRAUbWoCj1GvCxZIzOv3kFfrUz2hfe5QQTAAq8yvkvQQwgwDRcoAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s16_noodle.webp" alt="海鲜面"></div></figure>
+      <p class="qcap">面的淘金式吃法，刨一刨，又出现一个小海鲜</p>
+    </div>
+
+    <div class="gal a rv" style="align-items:start">
+      <figure style="margin:0"><div class="box" data-id="s13_forest" data-cap="杉树" style="background-image:url(data:image/webp;base64,UklGRsoAAABXRUJQVlA4IL4AAADwBACdASoYACAAPxF6slQsJyQjKAqpgCIJbEwARhlAjB4LMWjwgVGtRXC5PC9pUZAA/q9tdMtCnny2gwXGEhriZURWsEz0+d9NpDrXuFlLFvyRbHsHiU64FedWRvfKUPWwC4ajInQras2qTPwbjwDppUWTHj4EDtybFAYvRcwwjwpqkmwPTGTapkmFoF5cFa26TR8apqP+0UmvPVI9/OuCBp+tcQZrFTxMTc6VZmk2Jgi2EQjbl4YDX6cANQAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s13_forest.webp" alt="落羽杉"></div>
+        <figcaption class="cap">杉树</figcaption></figure>
+      <figure style="margin:0"><div class="box" data-id="s14_garden" data-cap="冬日绿意" style="background-image:url(data:image/webp;base64,UklGRhQBAABXRUJQVlA4IAgBAADQBQCdASoYACAAPxFwr1AsJiQisAgBgCIJagCdEf/ngBjQJ+9ONg5B87sA8D9NQbXaVOkyscxsAP7abqbPL/ZOdpH/ZHzxSxGxVc+F+gqreB+0R0PcsuI/Wza5lQMP3WkkOF80qCMjb/evh3MNl16JX4fD3lPO2TbqAt09ewQxJqczw1JlW0hzHvbl3egjb667NF8aRzzDEvFVLM2FQ6Yt6XX4kz0D57gSavYtFpQVQUc8SUpDxF+SvpjKrIorFVQ0OOcZVlUxdxHaMkuAK3IsUwi6cYiW3TPNjtocW0HrPRQzj9vye+Lo2DfgCGtnWdIj8XI7ALpVG7JPMYioMfS2E+9Oid5AAAA=);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s14_garden.webp" alt="公园花带"></div>
+        <figcaption class="cap">冬日绿意</figcaption></figure>
+    </div>
+
+    <div class="gal a rv" style="align-items:start">
+      <figure style="margin:0"><div class="box" data-id="s19_truss" data-cap="钢桁架" style="background-image:url(data:image/webp;base64,UklGRgQBAABXRUJQVlA4IPgAAACQBgCdASoYACAAPxFys1MsJiSisBgIAYAiCWwAuzlA3Wvf8bwLh3oE7deIN4EaInIV9zAwptTxyx+U7yRAAP3T3cSS9BxsYxmzxjbphB86FKy/80IMQBkd+9FhrWc4G2+UqEak2hrdDK0SwNYLMW6n1RDg0RDiFSbgzppiHtvE3oX507dtwdd7YGVTC4pdgl1xJL36nPE+y+uU/uvyZZZfa5P7kr4ba2i/s9y25i2KaZJDA9sdC5YtRgvERtxi48/EseLDeUoJUcwK662LxO17NRcJKm3+sb9UC5SEcm7m4wsMBVgNlqcUo4hJbu8pyu49oZ5fMoAAAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s19_truss.webp" alt="桥下钢桁架"></div>
+        <figcaption class="cap">钢桁架</figcaption></figure>
+      <figure style="margin:0"><div class="box" data-id="s19_grid" data-cap="格栅" style="background-image:url(data:image/webp;base64,UklGRvwAAABXRUJQVlA4IPAAAACQBQCdASoYACAAPwVurlArpqSisAwBcCCJbAC32KnDGahOZOpdtP8fdazW7m+on7KkmgmsAAD+SlWUcZWVu9sgBRLRoXqDBJNPS40vcsxIDSqQJbP6j4bAo4LsgLK088Z4S6l8vLTr7XgYoXboEr7arLGdQCAi5ZkaosKRcxZE1O7bV4o3k6j/RySUXg/iXeOJw+hMYpKk7k0CwytLgGA0j5sE0zE0eGwml0huf9WaM/MebeCxT9xN08JTX1n5g51fmKL4lZzbw7RIJMOZYNiwkjAw0xGmcR6UHcSyrJCsCXQF+DbIQFPANvWUbSMAAAA=);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s19_grid.webp" alt="桥腹格栅"></div>
+        <figcaption class="cap">格栅</figcaption></figure>
+    </div>
+
+    <figure class="rv" style="width:min(800px,92%);margin:0 auto var(--gy)">
+      <div class="box" style="aspect-ratio:auto" data-id="s15_street" style="background-image:url(data:image/webp;base64,UklGRuAAAABXRUJQVlA4INQAAAAQBgCdASoYACAAPxF4slIsJySisBgIAYAiCWwAsSVBOvtwswD9AN7VApckjEDLsJzn/hAWRFd01ugA+eMSDa7/1Jd7QOGbzujFtvueIiF9S5E6iYYaXxeBUgE9Xdeek/Vo4DHfAecQYghJBQsg0IhP0qxrzaX69KmMP4yQGY+ufzjQIqTBL/dP3KTdINeft+IOJr4iCx6eQq/JPh1tMakZ8yTiJo+3DaPJjR+2IZ5nypmLcgp+DkHbGi82d3JiFWCY1tjqWFZouBdevRNbFN+xsAAAAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s15_street.webp" alt="梧桐街景"></div>
+    </figure>
+
+    <div class="cbrew rv" aria-hidden="true">
+      <div class="cup">
+        <svg viewBox="0 0 120 120">
+          <path class="st" d="M32 42c-9-9 9-14 0-22s8-13 0-20"/>
+          <path class="st d2" d="M60 42c-9-9 9-14 0-22s8-13 0-20"/>
+          <path class="st d3" d="M88 42c-9-9 9-14 0-22s8-13 0-20"/>
+          <path d="M14 110c0-24 20-42 46-42s46 18 46 42" fill="none"
+            stroke="rgba(75,127,153,.7)" stroke-width="2" stroke-linecap="round"/>
+          <path d="M104 76c17 0 25 6 25 15s-9 13-25 13" fill="none"
+            stroke="rgba(75,127,153,.7)" stroke-width="2" stroke-linecap="round"/>
+          <path d="M22 110h76" stroke="rgba(75,127,153,.7)" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div class="beans">
+        <svg class="bean" viewBox="0 0 26 20" aria-hidden="true">
+          <ellipse cx="13" cy="10" rx="12" ry="9"/><path d="M13 3.4c-4 2.6-4 5.8 0 8.4s4 5.8 0 8.4"/>
+        </svg>
+        <svg class="bean" viewBox="0 0 26 20" aria-hidden="true">
+          <ellipse cx="13" cy="10" rx="12" ry="9"/><path d="M13 3.4c-4 2.6-4 5.8 0 8.4s4 5.8 0 8.4"/>
+        </svg>
+        <svg class="bean" viewBox="0 0 26 20" aria-hidden="true">
+          <ellipse cx="13" cy="10" rx="12" ry="9"/><path d="M13 3.4c-4 2.6-4 5.8 0 8.4s4 5.8 0 8.4"/>
+        </svg>
+        <svg class="bean" viewBox="0 0 26 20" aria-hidden="true">
+          <ellipse cx="13" cy="10" rx="12" ry="9"/><path d="M13 3.4c-4 2.6-4 5.8 0 8.4s4 5.8 0 8.4"/>
+        </svg>
+        <svg class="bean" viewBox="0 0 26 20" aria-hidden="true">
+          <ellipse cx="13" cy="10" rx="12" ry="9"/><path d="M13 3.4c-4 2.6-4 5.8 0 8.4s4 5.8 0 8.4"/>
+        </svg>
+        <svg class="bean" viewBox="0 0 26 20" aria-hidden="true">
+          <ellipse cx="13" cy="10" rx="12" ry="9"/><path d="M13 3.4c-4 2.6-4 5.8 0 8.4s4 5.8 0 8.4"/>
+        </svg>
+      </div>
+    </div>
+
+    <div class="gal a rv" style="align-items:start;margin-bottom:calc(var(--gy) * .82)">
+      <figure style="margin:0"><div class="box" data-id="c01_pour" data-cap="滴滤咖啡加炼乳的甜蜜" style="background-image:url(data:image/webp;base64,UklGRjABAABXRUJQVlA4ICQBAAAwBgCdASoYACAAPxFwrVAsJiQisAgBgCIJbACxFLJz4BbUjN8qKdS8QJsvYMo4QDV2R5v/DONjBgQAAPz22T9cOS12YQ1C1BNOFQJPHleD1YmzgndctfOXGUSF+HQjE0aFG8mkjbISXGdT3mrSh76LQggBGzrS2zNBmyGRuNj2Ev7V4ho3h/PGeNY3Eq5X/t9mvRd/X+qlym0q7NsG5RgrPE1qHnlm8ghN8PAUiekhnVaXy6TBY3WpFG5NGHbVVIXLutxe8DWF9uwkfrQRbrClxt/S07oYHbS/viSfi3YHXLAqRGx7hh6wjmH8RUMdaIkExFvJv9MLKCWRQkruIn+GeVRNhAWqWLB/ZaQZ4V2CKueVyeGMyVL9RQyvd8NEw50/7AAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="c01_pour.webp" alt="手冲"></div>
+        <figcaption class="cap">滴滤咖啡加炼乳的甜蜜</figcaption></figure>
+      <figure style="margin:0"><div class="box" data-id="c02_pot" data-cap="再来一壶热手冲" style="background-image:url(data:image/webp;base64,UklGRh4BAABXRUJQVlA4IBIBAADwBQCdASoYACAAPxF2sFIsJyQisBgIAYAiCWwArjl/pUEka+oRMeQpThynuseLRfhYWGVtUvNzzAD+3u/aP3kM+aECCI77v4rvFetsR7EiW7xoeOHHqblAPWA2rxVzUzPxgU7SSC3m5Hj/0ahMto/gabNSu3ZdTcb/vSnV0fz+9rFLfkYuqA1jEqiDLXuL74AbhKtWaJy4AI8M1vr6Ka+YES8ANwCg0ETsUsmM1WD02yhZHN41jRx0kXfkK1c07hmK+eKZHDMARaz0JFfSpvQrjpdXfT+HQC/GUoMhz8rCo6lI98rt/6wxHBvVaGuwBysd5igj30podtTLqK5i2EiO5C/xHMSJHsZgA7qekyLp0gAA);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="c02_pot.webp" alt="分享壶"></div>
+        <figcaption class="cap">再来一壶热手冲</figcaption></figure>
+    </div>
+
+    <div class="gal a rv" style="align-items:start">
+      <figure style="margin:0"><div class="box" data-id="c03_sign" data-cap="八角屿咖啡" style="background-image:url(data:image/webp;base64,UklGRvIAAABXRUJQVlA4IOYAAAAQBgCdASoYACAAPxF4slIsJySisBgIAYAiCWwAnTNzgAAIZ6jFNy8W75muFbWhgcqm0X+a+aFGYwAA/qbEN+SF+Qq45c7rQshmgGkmmbKjbb+l3wjhH7F0FZgRjZVqJgd+7+RThMttpZ4iD/ZwAON0j6FBhhkn2GDxKeK3Zk3YW5rL6V6B5jl6/pvkZ6JJlslXJbz5tZvyo3vfMi/IDSs+TClxxep0c0KAB6h8Ls1G/5TV1y8dUIw+bOyJp8ycOLuitUCCKH0easYxr74sTwNorJKrM8lWY/E763rzPgYYhFqef4AAAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="c03_sign.webp" alt="八角屿咖啡"></div>
+        <figcaption class="cap">八角屿咖啡</figcaption></figure>
+      <figure style="margin:0"><div class="box" data-id="s17_cafe" data-cap="窗外是淡水路" style="background-image:url(data:image/webp;base64,UklGRvgAAABXRUJQVlA4IOwAAABQBQCdASoYACAAPxF6s1QsJyQjKAqpgCIJbACo9DTsQm5EtiysJTQdz8wdnrvm2/1n4gAA/sOEqT3f3EdF4tNJ/mrCcBfcgAkHpl/UrLzF0dv+3JRd9VXUGkLtSLRDtINOV2tSpACEgzian7eI2Q0Pc+AZUfEScLUf4qzcXpr5dhPK8NQwzemXtZhkBq9XdxzgzBScVMg2a8Im+ICZoli9E2TZhuzUwi0OfNJLE8sicYTZ/qiG1ZgqN85fcxzqqzHfrlaqXLRfECGbzciZ3BjgETnC3va7SXmxCKb4qvarvCcbjDxa1jdPgBAgAA==);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s17_cafe.webp" alt="咖啡馆窗外"></div>
+        <figcaption class="cap">窗外是淡水路</figcaption></figure>
+    </div>
+
+    <div class="rv" style="display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,72px);
+      align-items:end;margin-bottom:calc(var(--gy) * .3)">
+      <figure class="p34" style="width:min(520px,100%);margin:0">
+        <div class="box" data-id="s18_park27" data-cap="光复路的公园" style="background-image:url(data:image/webp;base64,UklGRtIAAABXRUJQVlA4IMYAAAAwBgCdASoYACAAPxFyslMsJiQisBgIAYAiCWIArjyrSf5dzM5lzCxuJd2TIvM8ee4BZlSFHd49g4KsAP7eyjZJnnfj1ZGFsMXpyEeU3fKaC/3QjmASYrzm2BKK00C57Lct4asALJZEdpA+eZAXdSQVoxWOKN85p4p6DuJGfSaHaB8GipYPdKTKcoDNzQq38yoJPrhEQ5dHbzJ+Wc+9kY1r8UYA1s3uq6h2h9qxvRJcTt9ke77QqKjZQ6ZhACY/Fkpho/6AAAA=);background-size:cover;background-position:50% 50%"><img decoding="async" loading="lazy" src="s18_park27.webp" alt="光复路附近的公园"></div>
+      </figure>
+      <div style="padding-bottom:22px">
+        <p class="micro" data-slot="T11b" style="color:var(--a1)">秋天尚在场</p>
+        <p style="margin-top:14px;font-family:var(--serif-cn);font-weight:400;
+          font-size:clamp(24px,2.8vw,38px);letter-spacing:.04em;line-height:1.4" data-slot="T11c">上海，再会</p>
+      </div>
+    </div>
+
+    <div class="finale rv">
+      <div class="fin-art" aria-hidden="true">
+        <svg viewBox="0 0 1000 300" preserveAspectRatio="xMidYMax meet">
+          <path d="M40 250h920"/>
+          <path d="M92 250V198h60v52M92 198h60M92 214h60"/>
+          <path d="M164 250V176h48v74M164 176h48M188 176c0-13 12-19 12-19s12 6 12 19"/>
+          <path d="M222 250V194h38v56M222 194h38M222 210h38"/>
+          <path d="M270 250V170h40v80M270 170h40M290 170v-26M282 144h16M290 144v-9"/>
+          <path d="M320 250V186h70v64M320 186 355 158 390 186M355 186v64"/>
+          <path d="M402 250V200h42v50M402 200h42M423 200v-8"/>
+          <path d="M466 250V212h34v38M466 212c0-8 17-8 17 0M483 212v-10"/>
+          <path d="M566 250 588 158M612 250 588 158"/>
+          <circle cx="588" cy="146" r="10"/><circle cx="588" cy="198" r="7"/>
+          <path d="M588 136v-16M580 120h16M588 120v-7"/>
+          <path d="M688 250V102l17-22 17 22v148M688 138h34M688 178h34"/>
+          <path d="M742 250V126l13-18 13 18v124M742 162h26M742 198h26M742 232h26M755 108v-9"/>
+          <path d="M800 250V88c0-11 7-17 15-17s15 6 15 17v162M800 136h30"/>
+          <g opacity=".5">
+            <path d="M0 264h1000"/>
+            <path d="M40 276c22-7 44 7 66 0s44 7 66 0 44 7 66 0 44 7 66 0 44 7 66 0 44 7 66 0 44 7 66 0 44 7 66 0 44 7 66 0 44 7 66 0 44 7 66 0 44 7 66 0"/>
+            <path d="M0 288c22-6 44 6 66 0s44 6 66 0 44 6 66 0 44 6 66 0 44 6 66 0 44 6 66 0 44 6 66 0 44 6 66 0 44 6 66 0 44 6 66 0 44 6 66 0 44 6 66 0" opacity=".6"/>
+          </g>
+        </svg>
+      </div>
+      <div class="fin-side" aria-hidden="true"><span>SHANGHAI</span><i></i><span>2026 · WINTER</span></div>
+      <div class="fin-seal" aria-hidden="true">虎</div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="wrap">
+  <span data-slot="T14a">上海 · 2026.12.25 — 12.27</span>
+  <span data-slot="T14b">摄影 / 胖虎 📸 (^_^)</span>
+</footer>
+
+<button class="top" aria-label="回到顶部">↑</button>
+
+<div class="lb" id="lb" aria-hidden="true" role="dialog" aria-label="照片查看">
+  <button class="x" aria-label="关闭">✕</button>
+  <button class="pv" aria-label="上一张">‹</button>
+  <button class="nx" aria-label="下一张">›</button>
+  <figure><img decoding="async" loading="lazy" id="lbimg" src="s07_live_hello.webp" alt=""><figcaption id="lbcap"></figcaption></figure>
+  <div class="count" id="lbcount"></div>
+</div>
+
+<script>
+(function(){
+  /* 开屏胶卷：3.2s 后自动收起；可点跳过、可滑动跳过 */
+  var reel=document.getElementById('reel');
+  function endReel(){
+    if(!reel || reel.dataset.done) return;
+    reel.dataset.done='1';
+    if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){
+      reel.style.display='none'; document.body.style.overflow=''; return;
+    }
+    reel.classList.add('out');
+    setTimeout(function(){
+      document.body.style.overflow='';
+      if(reel && reel.parentNode) reel.parentNode.removeChild(reel);
+    },840);
+  }
+  if(reel){
+    document.body.style.overflow='hidden';
+    setTimeout(endReel,3200);
+    setTimeout(endReel,6000);            /* 兜底：计时器被节流也不至于锁死页面 */
+    window.addEventListener('pageshow',function(e){ if(e.persisted) endReel(); });
+    var sk=document.getElementById('reelskip');
+    if(sk) sk.addEventListener('click',endReel);
+    window.addEventListener('wheel',endReel,{passive:true,once:true});
+    window.addEventListener('touchmove',endReel,{passive:true,once:true});
+  }
+
+  var nav=document.getElementById('nav'),
+      navcur=document.getElementById('navcur'),
+      prog=document.querySelector('.prog i'),
+      topBtn=document.querySelector('.top'),
+      links=[].slice.call(document.querySelectorAll('.tl a')),
+      secs=links.map(function(a){return document.getElementById(a.dataset.sec);}),
+      curId=null;
+
+  function onScroll(){
+    var y=window.scrollY||document.documentElement.scrollTop,
+        h=document.documentElement.scrollHeight-window.innerHeight;
+    prog.style.width=(h>0?(y/h*100):0)+'%';
+    nav.classList.toggle('on',y>60);
+    topBtn.classList.toggle('on',y>700);
+    var cur=null;
+    secs.forEach(function(s){
+      if(s && s.getBoundingClientRect().top<=window.innerHeight*0.4) cur=s.id;
+    });
+    if(cur!==curId){
+      curId=cur;
+      links.forEach(function(a){ a.classList.toggle('act',a.dataset.sec===cur); });
+      var hit=links.filter(function(a){return a.dataset.sec===cur;})[0];
+      navcur.textContent=hit?hit.dataset.cur:'DAY 01 · 12.25';
+    }
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  onScroll();
+
+  topBtn.addEventListener('click',function(){ window.scrollTo({top:0,behavior:'smooth'}); });
+
+  [].forEach.call(document.images,function(img){
+    if(img.complete) img.classList.add('loaded');
+    else img.addEventListener('load',function(){ img.classList.add('loaded'); });
+    img.addEventListener('error',function(){ img.classList.add('loaded'); });
+  });
+
+  var rvs=[].slice.call(document.querySelectorAll('.rv'));
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(e.isIntersecting){
+          var i=rvs.indexOf(e.target);
+          e.target.style.transitionDelay=((i%3)*80)+'ms';
+          e.target.classList.add('in');
+          io.unobserve(e.target);
+        }
+      });
+    },{threshold:.04,rootMargin:'0px 0px -8% 0px'});
+    rvs.forEach(function(el){ io.observe(el); });
+  }else{ rvs.forEach(function(el){ el.classList.add('in'); }); }
+
+  var lb=document.getElementById('lb'), lbimg=document.getElementById('lbimg'),
+      lbcap=document.getElementById('lbcap'), lbcount=document.getElementById('lbcount'),
+      boxes=[].slice.call(document.querySelectorAll('.box[data-id]')),
+      idx=0,
+      list=boxes.map(function(b){
+        return {src:b.querySelector('img').getAttribute('src'), cap:b.dataset.cap||''};
+      });
+
+  function pad(n){ return (n<10?'0':'')+n; }
+  function show(i){
+    idx=(i+list.length)%list.length;
+    lbimg.src=list[idx].src;
+    lbcap.textContent=list[idx].cap;
+    lbcount.textContent=pad(idx+1)+' / '+pad(list.length);
+    lbimg.alt=list[idx].cap||'照片';
+    lb.classList.add('on');
+    lb.setAttribute('aria-hidden','false');
+    document.body.style.overflow='hidden';
+    var xb=lb.querySelector('.x'); if(xb) xb.focus({preventScroll:true});
+  }
+  function close(){
+    lb.classList.remove('on');
+    lb.setAttribute('aria-hidden','true');
+    document.body.style.overflow='';
+    if(lastBox) lastBox.focus({preventScroll:true});
+  }
+  var lastBox=null;
+  boxes.forEach(function(b,i){ b.addEventListener('click',function(){ lastBox=b; show(i); }); });
+  lb.querySelector('.x').addEventListener('click',close);
+  lb.querySelector('.pv').addEventListener('click',function(e){ e.stopPropagation(); show(idx-1); });
+  lb.querySelector('.nx').addEventListener('click',function(e){ e.stopPropagation(); show(idx+1); });
+  lb.addEventListener('click',function(e){ if(e.target===lb) close(); });
+  document.addEventListener('keydown',function(e){
+    if(!lb.classList.contains('on')) return;
+    if(e.key==='Escape'){ e.preventDefault(); close(); }
+    if(e.key==='ArrowLeft'){ e.preventDefault(); show(idx-1); }
+    if(e.key==='ArrowRight'){ e.preventDefault(); show(idx+1); }
+    if(e.key==='Tab'){
+      var f=lb.querySelectorAll('button'), first=f[0], last=f[f.length-1];
+      if(e.shiftKey && document.activeElement===first){ e.preventDefault(); last.focus(); }
+      else if(!e.shiftKey && document.activeElement===last){ e.preventDefault(); first.focus(); }
+    }
+  });
+  var tx=0;
+  lb.addEventListener('touchstart',function(e){ tx=e.touches[0].clientX; },{passive:true});
+  lb.addEventListener('touchend',function(e){
+    var d=e.changedTouches[0].clientX-tx;
+    if(Math.abs(d)>52) show(idx+(d<0?1:-1));
+  },{passive:true});
+})();
+</script>
+
+<script>
+(function(){
+  if(!/[?&]review/.test(location.search)) return;
+  document.body.classList.add('review');
+  var map={d1:'D1',n:'N',d2:'D2',d3:'D3'};
+  ['d1','n','d2','d3'].forEach(function(id){
+    var sec=document.getElementById(id); if(!sec) return;
+    var tag=map[id], n=0;
+    var dh=sec.querySelector('.dh');
+    if(dh){ var b=document.createElement('span'); b.className='idx'; b.textContent=tag+'-00'; dh.appendChild(b); }
+    var figs=sec.querySelectorAll('figure');
+    [].forEach.call(figs,function(f){
+      if(f.closest('.reel')) return;
+      n++;
+      var b=document.createElement('span'); b.className='idx';
+      b.textContent=tag+'-'+(n<10?'0':'')+n; f.appendChild(b);
+    });
+    var en=sec.querySelector('.endnote');
+    if(en){ var b2=document.createElement('span'); b2.className='idx'; b2.textContent=tag+'-99'; en.appendChild(b2); }
+  });
+  var lg=document.createElement('div');
+  lg.className='rlegend';
+  lg.innerHTML='批注模式 · 每张图上角是它的编号<br><b>例：D1-05 太亮 / N-02 挪到 N-01 前面 / D3 整体太挤</b><br>说完发我就行，不用截图';
+  document.body.appendChild(lg);
+  lg.addEventListener('click',function(){ lg.style.display='none'; });
+})();
+</script>
+<audio id="bgmAudio" loop preload="metadata" playsinline src="bgm.mp3"></audio>
+
+<script>
+/* 背景音乐：开关长在圣诞树上（开屏大树 + 右下角小树，点击事件委托，节点后插入也能用）
+   音量 5%、0.8 倍速、淡入更慢 */
+(function(){
+  var D=document, audio=D.getElementById('bgmAudio');
+  if(!audio) return;
+  var TARGET=0.05, started=false;
+  audio.volume=0;
+  try{ audio.playbackRate=0.8; }catch(e){}
+  audio.addEventListener('loadedmetadata',function(){ try{ audio.playbackRate=0.8; }catch(e){} });
+
+  function trees(){ return [].slice.call(D.querySelectorAll('[data-bgm-toggle]')); }
+
+  function render(){
+    var playing=!audio.paused && !audio.ended;
+    trees().forEach(function(t){
+      t.classList.toggle('is-playing',playing);
+      t.setAttribute('aria-pressed',String(playing));
+    });
+  }
+  function fade(){
+    var v=0, t=setInterval(function(){
+      v=Math.min(TARGET,v+0.004); audio.volume=v;
+      if(v>=TARGET) clearInterval(t);
+    },300);
+  }
+  function play(){
+    var r=audio.play(); if(r&&r.catch) r.catch(function(){});
+    if(!started){ started=true; fade(); }
+  }
+  function toggle(){
+    if(audio.paused) play(); else audio.pause();
+  }
+
+  ['click'].forEach(function(ev){
+    D.addEventListener(ev,function(e){
+      var t=e.target;
+      if(!t || !t.closest) return;
+      var hit=t.closest('[data-bgm-toggle]');
+      if(!hit) return;
+      e.preventDefault();
+      e.stopPropagation();
+      toggle();
+    },{passive:false});
+  });
+  D.addEventListener('keydown',function(e){
+    var t=e.target;
+    if(!t || !t.closest) return;
+    if(t.closest('[data-bgm-toggle]') && (e.key===' '||e.key==='Enter')){ e.preventDefault(); toggle(); }
+  });
+
+  ['play','pause','ended'].forEach(function(ev){ audio.addEventListener(ev,render); });
+
+  /* 开屏收起后再放右下角那棵小树，避免同时出现两棵树 */
+  var t=setInterval(function(){
+    if(!D.getElementById('reel')){ D.body.classList.add('tree-on'); clearInterval(t); }
+  },260);
+  render();
+})();
+</script>
+
+
+<div class="bgm-tree" data-bgm-toggle role="button" tabindex="0" aria-label="播放背景音乐" aria-pressed="false"><div class="bgm-tree-float"><svg viewBox="0 0 140 206">
+      <defs>
+        <linearGradient id="ftgr" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#6ec089"/><stop offset=".55" stop-color="#349259"/>
+          <stop offset="1" stop-color="#18543a"/>
+        </linearGradient>
+        <radialGradient id="ftgl" cx=".5" cy=".5" r=".5">
+          <stop offset="0" stop-color="#fff2bd" stop-opacity=".6"/>
+          <stop offset="1" stop-color="#fff2bd" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <ellipse cx="70" cy="118" rx="76" ry="86" fill="url(#ftgl)"/>
+      <path d="M70 20 102 76H38z" fill="url(#ftgr)"/>
+      <path d="M70 50 116 118H24z" fill="url(#ftgr)"/>
+      <path d="M70 84 128 164H12z" fill="url(#ftgr)"/>
+      <rect x="62" y="164" width="16" height="18" rx="3" fill="#8b5f3b"/>
+      <path d="M70 8l3 8.6 9.1 1-6.9 6 2.2 8.9L70 28.2l-7.4 4.3 2.2-8.9-6.9-6 9.1-1z" fill="#ffd76a"/>
+      <g fill="#fff7d2" class="lights">
+        <circle cx="70" cy="40" r="2.2"/><circle cx="58" cy="62" r="2.2"/>
+        <circle cx="84" cy="64" r="2.2"/><circle cx="46" cy="100" r="2.2"/>
+        <circle cx="72" cy="94" r="2.2"/><circle cx="97" cy="104" r="2.2"/>
+        <circle cx="40" cy="140" r="2.2"/><circle cx="64" cy="132" r="2.2"/>
+        <circle cx="92" cy="140" r="2.2"/><circle cx="110" cy="154" r="2.2"/>
+        <circle cx="56" cy="154" r="2.2"/><circle cx="80" cy="150" r="2.2"/>
+        <circle cx="66" cy="78" r="1.8"/><circle cx="88" cy="84" r="1.8"/>
+        <circle cx="54" cy="88" r="1.8"/><circle cx="78" cy="116" r="1.8"/>
+        <circle cx="98" cy="126" r="1.8"/><circle cx="50" cy="122" r="1.8"/>
+        <circle cx="70" cy="144" r="1.8"/><circle cx="30" cy="156" r="1.8"/>
+      </g>
+      <path class="ribbon" d="M34 154C50 136 96 104 110 70"/>
+      <path class="ribbon" d="M108 154C94 136 48 104 34 70"/>
+      <path class="bow" d="M70 103l-16-6v13z"/>
+      <path class="bow" d="M70 103l16-6v13z"/>
+      <path class="ribbon" d="M66 108c-7 11-15 17-25 21"/>
+      <path class="ribbon" d="M74 108c7 11 15 17 25 21"/>
+      <circle class="ribbonk" cx="70" cy="103.4" r="3.1"/>
+      <g class="spark">
+        <path d="M34 70l1.6 4.6 4.6 1.6-4.6 1.6L34 82.4l-1.6-4.6-4.6-1.6 4.6-1.6z"/>
+        <path d="M104 60l1.4 4 4 1.4-4 1.4-1.4 4-1.4-4-4-1.4 4-1.4z"/>
+        <path d="M22 116l1.2 3.4 3.4 1.2-3.4 1.2-1.2 3.4-1.2-3.4-3.4-1.2 3.4-1.2z"/>
+        <path d="M124 142l1.5 4.2 4.2 1.5-4.2 1.5-1.5 4.2-1.5-4.2-4.2-1.5 4.2-1.5z"/>
+        <path d="M16 88l1.3 3.6 3.6 1.3-3.6 1.3L16 97.8l-1.3-3.6-3.6-1.3 3.6-1.3z"/>
+        <path d="M118 96l1.3 3.4 3.4 1.3-3.4 1.3-1.3 3.4-1.3-3.4-3.4-1.3 3.4-1.3z"/>
+        <path d="M96 32l1.2 3.2 3.2 1.2-3.2 1.2L96 40.8l-1.2-3.2-3.2-1.2 3.2-1.2z"/>
+      </g>
+    </svg><span class="bgm-note" aria-hidden="true"><i><svg viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="7.6" cy="17.3" rx="4.3" ry="3.3" transform="rotate(-18 7.6 17.3)"/><rect x="10.5" y="3" width="2" height="14.6"/><path d="M12.5 3c4.3.6 6.5 2.9 6.5 6.1 0 1.2-.4 2.3-1 3.1.3-2.5-1.4-4.6-5.5-5.4z"/></g></svg></i><i><svg viewBox="0 0 24 24"><g fill="currentColor"><ellipse cx="7.6" cy="17.3" rx="4.3" ry="3.3" transform="rotate(-18 7.6 17.3)"/><rect x="10.5" y="3" width="2" height="14.6"/><path d="M12.5 3c4.3.6 6.5 2.9 6.5 6.1 0 1.2-.4 2.3-1 3.1.3-2.5-1.4-4.6-5.5-5.4z"/></g></svg></i></span></div></div>
+</body>
+</html>
